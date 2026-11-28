@@ -1,5 +1,68 @@
 [
   {
+    "tag_name": "078898c",
+    "target_commitish": "078898ce11194f646adcf4478e2ccaf3e4796754",
+    "published_at": "2026-11-28T15:55:34Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/078898c",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/078898ce11194f646adcf4478e2ccaf3e4796754",
+    "changelog": {
+      "title": "078898c_canary_experimental",
+      "changes": "- [BASE] Make POSIX thread termination unwind safely (`078898c`)\n- [App] Keep Xenia open when a title exits to the dashboard (`d6dbd93`)\n- [XAM] Swap xex in-process on XamLoaderLaunchTitle (`5c742ac`)\n- [Emulator] Fully tear down titles on termination (`45e61f7`)\n- [Patcher] Reset patches and plugins when a title exits (`3896b7c`)\n- [Kernel] Release title objects, modules and content on termination (`6fa2dcd`)\n- [APU/GPU] Release title state on termination (`43b0957`)\n- [Memory] Release title allocations on termination (`7c90f2a`)\n- [CPU] Discard the guest code of terminated titles (`4758ee6`)\n- [Base] Add helpers for safely terminating guest threads (`0c3c7cd`)\n- [XAM] Load the online schema at a fixed address (`02387f7`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/0dd2ba5...078898c"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/078898c/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/078898c/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "0dd2ba5",
+    "target_commitish": "0dd2ba5b3e976af426c40da46a26be28ba5bd5ba",
+    "published_at": "2026-11-28T15:04:50Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/0dd2ba5",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/0dd2ba5b3e976af426c40da46a26be28ba5bd5ba",
+    "changelog": {
+      "title": "0dd2ba5_canary_experimental",
+      "changes": "- [Base] Apply the Win32 timer and MMCSS cvars after loading the config (`0dd2ba5`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/e6c8c7f...0dd2ba5"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/0dd2ba5/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/0dd2ba5/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "e6c8c7f",
+    "target_commitish": "e6c8c7fa24fdb0e35447f011f21c05e2d50acaa4",
+    "published_at": "2026-11-28T14:03:33Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/e6c8c7f",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/e6c8c7fa24fdb0e35447f011f21c05e2d50acaa4",
+    "changelog": {
+      "title": "e6c8c7f_canary_experimental",
+      "changes": "- [Kernel] Dump the savegame ID instead of the title ID (`e6c8c7f`)\n- [XAM] Describe the storage device selector (`ace612c`)\n- [UI] Show a coloured initial tile for profiles without a gamerpic (`b3f2bae`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/b85977e...e6c8c7f"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e6c8c7f/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e6c8c7f/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "b85977e",
     "target_commitish": "b85977e21976534e707589614be3730886abc05c",
     "published_at": "2026-11-28T01:06:22Z",
