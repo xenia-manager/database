@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "1650ca7",
+    "target_commitish": "1650ca70437245b312d24af5a1bd7d415e73297b",
+    "published_at": "2026-11-29T01:27:59Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/1650ca7",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/1650ca70437245b312d24af5a1bd7d415e73297b",
+    "changelog": {
+      "title": "1650ca7_canary_experimental",
+      "changes": "- [APP] Dedupe recent titles by file path (`1650ca7`)\n- [UI] Explain gamertag rules in the create profile dialog (`6202561`)\n- [UI] Share the create profile dialog with the sign in dialog (`ca25d10`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/078898c...1650ca7"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1650ca7/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1650ca7/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "078898c",
     "target_commitish": "078898ce11194f646adcf4478e2ccaf3e4796754",
     "published_at": "2026-11-28T15:55:34Z",

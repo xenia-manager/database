@@ -1,6 +1,15 @@
 {
   "Artwork": {
     "Box": {
+      "3D": [
+        {
+          "CRC32": "2837410027",
+          "FileName": "r2_d09d7f91-36dc-453b-907f-e678fff6cad7.png",
+          "Region": "North America",
+          "Type": "Box - 3D",
+          "URL": "http://images.launchbox-app.com/r2_d09d7f91-36dc-453b-907f-e678fff6cad7.png"
+        }
+      ],
       "Back": [
         {
           "CRC32": "3249858659",
@@ -25,19 +34,13 @@
         },
         {
           "CRC32": "1452224568",
-          "FileName": "9d4c113b-a6b5-4ca9-94ed-9abe6be6cd3d.jpg",
+          "FileName": "r2_2a146324-31dc-4c4d-b15b-422c3d403f8e.jpg",
           "Region": "North America",
           "Type": "Box - Back",
-          "URL": "http://images.launchbox-app.com/9d4c113b-a6b5-4ca9-94ed-9abe6be6cd3d.jpg"
+          "URL": "http://images.launchbox-app.com/r2_2a146324-31dc-4c4d-b15b-422c3d403f8e.jpg"
         }
       ],
       "Front": [
-        {
-          "CRC32": "2196472649",
-          "FileName": "7325fb7b-3349-4701-a018-295fbd87b7c1.jpg",
-          "Type": "Box - Front",
-          "URL": "http://images.launchbox-app.com/7325fb7b-3349-4701-a018-295fbd87b7c1.jpg"
-        },
         {
           "CRC32": "606805132",
           "FileName": "dbffe68f-3667-4645-baa3-e8c2e9ca12b3.jpg",
@@ -65,6 +68,13 @@
           "Region": "North America",
           "Type": "Box - Front",
           "URL": "http://images.launchbox-app.com/cbe2740a-31bb-4a3a-abdd-c56025dc2c1b.jpg"
+        },
+        {
+          "CRC32": "2196472649",
+          "FileName": "r2_3e6b9254-3d9c-4132-acde-f09c048f5a1d.jpg",
+          "Region": "North America",
+          "Type": "Box - Front",
+          "URL": "http://images.launchbox-app.com/r2_3e6b9254-3d9c-4132-acde-f09c048f5a1d.jpg"
         }
       ],
       "Spine": [
@@ -84,10 +94,10 @@
         },
         {
           "CRC32": "1789401171",
-          "FileName": "5916ef58-6b52-4e90-bd26-b865dc5ebc62.jpg",
+          "FileName": "r2_3193e762-3467-4e7a-867a-2b95c978a12d.jpg",
           "Region": "North America",
           "Type": "Box - Spine",
-          "URL": "http://images.launchbox-app.com/5916ef58-6b52-4e90-bd26-b865dc5ebc62.jpg"
+          "URL": "http://images.launchbox-app.com/r2_3193e762-3467-4e7a-867a-2b95c978a12d.jpg"
         }
       ]
     },
@@ -105,6 +115,13 @@
         "Region": "Europe",
         "Type": "Disc",
         "URL": "http://images.launchbox-app.com/67228308-0e65-4c54-8e4f-504c82fa087e.jpg"
+      },
+      {
+        "CRC32": "3081360755",
+        "FileName": "r2_0da711e9-4e42-4f16-bf7b-0a5cc7db94d8.png",
+        "Region": "North America",
+        "Type": "Disc",
+        "URL": "http://images.launchbox-app.com/r2_0da711e9-4e42-4f16-bf7b-0a5cc7db94d8.png"
       }
     ],
     "Other": [
@@ -114,6 +131,43 @@
         "Type": "Clear Logo",
         "URL": "http://images.launchbox-app.com/fad81147-6a34-453d-a89c-e5184466b91f.png"
       }
+    ],
+    "Screenshots": [
+      {
+        "CRC32": "3514425651",
+        "FileName": "r2_27dc33ab-bffd-486e-aacb-3c2beaf77f29.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Select",
+        "URL": "http://images.launchbox-app.com/r2_27dc33ab-bffd-486e-aacb-3c2beaf77f29.png"
+      },
+      {
+        "CRC32": "1854903946",
+        "FileName": "r2_c7a5fa7e-2126-4434-a464-85b0bda6ac45.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Title",
+        "URL": "http://images.launchbox-app.com/r2_c7a5fa7e-2126-4434-a464-85b0bda6ac45.png"
+      },
+      {
+        "CRC32": "910353359",
+        "FileName": "r2_11d7a7c4-9d34-4121-b35b-a3bda3ea8975.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_11d7a7c4-9d34-4121-b35b-a3bda3ea8975.png"
+      },
+      {
+        "CRC32": "952752072",
+        "FileName": "r2_60b5f7c6-e937-4955-9670-da1bd8db1558.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_60b5f7c6-e937-4955-9670-da1bd8db1558.png"
+      },
+      {
+        "CRC32": "4111782963",
+        "FileName": "r2_6d92bd8f-cda9-4182-be03-2309c2f335f9.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_6d92bd8f-cda9-4182-be03-2309c2f335f9.png"
+      }
     ]
   },
   "CommunityRating": "4.375",
@@ -122,7 +176,8 @@
   "ESRB": "M - Mature",
   "Genres": "Shooter",
   "Name": "Metro: Last Light",
-  "Overview": "Metro: Last Light (also known as Metro 2033: A Light of Hope in Russia) is a single-player post-apocalyptic-themed first-person shooter video game with stealth and survival horror elements, developed by Ukrainian studio 4A Games and published by Deep Silver\n\nThe game is set in a post-apocalyptic Moscow, part of the universe of the novel Metro 2033 and its sequels, written by Russian author Dmitry Glukhovsky, but does not follow any direct storylines from the books. Previously announced as Metro 2034, the game is a sequel to the video game Metro 2033, and although Glukhovsky did work with developer 4A Games, it bears no relation to the book Metro 2034. Rumors on his website point to the upcoming book, Metro 2035, to be a novelization of Metro: Last Light, but it will cover the plot and dialogue in much greater detail and length.\n\nInitially, the game was to be published under THQ and expected to be released in the middle of 2012; it was announced on February 2, 2012, that the game would be delayed until the first quarter of 2013, and on March 1, 2013 the game was delayed again until May. Following THQ's closure in January 2013, the intellectual property was acquired by video game publisher Deep Silver.\n\nMetro: Last Light received positive reviews from critics. Praise was directed at the game's story (including its atmosphere, presentation, and environments), graphics (especially on Microsoft Windows, PlayStation 4, and Xbox One), and the improvements made over Metro 2033 (such as the controls, gunplay, sound, and stealth mechanics). The game did, however, draw some criticism for its linear sequences, AI, and technical issues.\n\nJust like the original game Metro 2033, Metro: Last Light is played from the perspective of Artyom, the player-character. The story takes place in post-apocalyptic Moscow, mostly inside the metro system, but occasionally missions bring the player above ground.\n\nAs a first-person shooter, Metro: Last Light features a variety of firearms, some fictional and some based on real weapons, which the player will use in combat. Combat alternates between the player fighting mutants and the player fighting hostile humans. Mutants do not possess weapons and tend to physically attack the player in swarms, while humans fight with the same firearms available to the player. The game features recharging health rather than a traditional health points system—if the player avoids taking damage for a period, health will slowly recharge. The player can speed up this process by using a stim from a medkit, which will almost instantly heal the player to full health. When the player is severely injured, it may take over twenty seconds to return to full health. Health does not regenerate on, or above the \"Hardcore\" difficulty.\n\nIn the post-apocalyptic environment, ammunition is a rare and essential commodity. Pre-apocalypse military-grade ammunition is used as currency; to avoid \"shooting money\", the player can also use lower quality bullets made within the Metros. Due to the scarcity of ammunition, a crucial aspect of gameplay is scavenging. The player can loot corpses and the environment for spare ammunition, as well as weapons and items. The military-grade ammo can be used to purchase other ammunition, weapons, and items within most of the Metro stations.\n\nThe game's locations reflect the dark atmosphere of real metro tunnels, with added survival horror elements. Paranormal phenomena such as shadow figures, hallucinations, and noises are frequent, and, for the most part, the player has to rely on their rechargeable flashlight (and sometimes, a pair of night-vision goggles) to find the way around in otherwise total darkness. Even more lethal is the surface, as it is severely irradiated and a gas mask must be worn at all times due to the toxic air. Often, locations have an intricate layout, and the game lacks any form of map, leaving the player to try to find their objectives with only a compass.\n\nAs Metro: Last Lig",
+  "Overview": "In the year 2034, a nuclear war has turned the world into a post-apocalyptic wasteland. In Moscow, the tunnels of the Metro have become a new home for the former inhabitants of the city. Within the catacombs, they fight for their survival, fending off hordes of hideous mutants born from the toxic atmosphere, as well as other factions desperate to take control of what little hospitable land remains. As they fight, they also search for a doomsday device that could be the key to their victory. A civil war is inevitable. During these dark hours, the players will embody Artyom, and become the last light for all of mankind.",
   "Publisher": "Deep Silver",
-  "ReleaseDate": "2013-05-14"
+  "ReleaseDate": "2013-05-14",
+  "WikipediaURL": "https://en.wikipedia.org/wiki/Metro:_Last_Light"
 }

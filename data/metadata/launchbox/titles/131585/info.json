@@ -3,12 +3,22 @@
     "Background": [
       {
         "CRC32": "1141138379",
-        "FileName": "8bf2322d-efa2-4f43-9a01-91b249ef9cfb.jpg",
+        "FileName": "r2_ed9f5614-1f48-4f5b-a275-a6ce449cd67e.jpg",
+        "Region": "World",
         "Type": "Fanart - Background",
-        "URL": "http://images.launchbox-app.com/8bf2322d-efa2-4f43-9a01-91b249ef9cfb.jpg"
+        "URL": "http://images.launchbox-app.com/r2_ed9f5614-1f48-4f5b-a275-a6ce449cd67e.jpg"
       }
     ],
     "Box": {
+      "3D": [
+        {
+          "CRC32": "2124250576",
+          "FileName": "r2_2bed1037-b5e3-45b9-9d12-72619ce89801.png",
+          "Region": "North America",
+          "Type": "Box - 3D",
+          "URL": "http://images.launchbox-app.com/r2_2bed1037-b5e3-45b9-9d12-72619ce89801.png"
+        }
+      ],
       "Back": [
         {
           "CRC32": "765386213",
@@ -16,6 +26,13 @@
           "Region": "Germany",
           "Type": "Box - Back",
           "URL": "http://images.launchbox-app.com/r2_17f08d25-440f-436a-9999-e1a90f1aa7ed.jpg"
+        },
+        {
+          "CRC32": "2395470839",
+          "FileName": "r2_95337bda-bc4f-4292-b615-d4cb0ee16993.jpg",
+          "Region": "North America",
+          "Type": "Box - Back",
+          "URL": "http://images.launchbox-app.com/r2_95337bda-bc4f-4292-b615-d4cb0ee16993.jpg"
         }
       ],
       "Front": [
@@ -28,10 +45,19 @@
         },
         {
           "CRC32": "3757087728",
-          "FileName": "628a8aaf-b7ce-43fd-a03c-61ab7ad85346.jpg",
+          "FileName": "r2_21bbb84a-7b99-4f9a-a647-007a85d8b5e5.jpg",
           "Region": "North America",
           "Type": "Box - Front",
-          "URL": "http://images.launchbox-app.com/628a8aaf-b7ce-43fd-a03c-61ab7ad85346.jpg"
+          "URL": "http://images.launchbox-app.com/r2_21bbb84a-7b99-4f9a-a647-007a85d8b5e5.jpg"
+        }
+      ],
+      "Spine": [
+        {
+          "CRC32": "91766730",
+          "FileName": "r2_352f8b30-e7f4-4b50-b1eb-b36eb370cf6b.jpg",
+          "Region": "North America",
+          "Type": "Box - Spine",
+          "URL": "http://images.launchbox-app.com/r2_352f8b30-e7f4-4b50-b1eb-b36eb370cf6b.jpg"
         }
       ]
     },
@@ -42,6 +68,13 @@
         "Region": "Europe",
         "Type": "Disc",
         "URL": "http://images.launchbox-app.com/6c48cb61-6b7f-48ac-b5a5-d113d453119d.png"
+      },
+      {
+        "CRC32": "3221255471",
+        "FileName": "r2_11a22b30-a367-4c6c-8cbd-264b0e74997e.png",
+        "Region": "North America",
+        "Type": "Disc",
+        "URL": "http://images.launchbox-app.com/r2_11a22b30-a367-4c6c-8cbd-264b0e74997e.png"
       }
     ],
     "Other": [
@@ -53,9 +86,40 @@
       },
       {
         "CRC32": "123617935",
-        "FileName": "c08c6ad1-55d0-408b-a120-1371eb607fc9.png",
+        "FileName": "r2_fbde8b8a-61a2-4c54-a2a2-46250c93b35a.png",
+        "Region": "North America",
         "Type": "Clear Logo",
-        "URL": "http://images.launchbox-app.com/c08c6ad1-55d0-408b-a120-1371eb607fc9.png"
+        "URL": "http://images.launchbox-app.com/r2_fbde8b8a-61a2-4c54-a2a2-46250c93b35a.png"
+      }
+    ],
+    "Screenshots": [
+      {
+        "CRC32": "3884373082",
+        "FileName": "r2_7123293c-aae2-4c1c-a206-83517281aaa6.png",
+        "Region": "North America",
+        "Type": "Screenshot - Game Select",
+        "URL": "http://images.launchbox-app.com/r2_7123293c-aae2-4c1c-a206-83517281aaa6.png"
+      },
+      {
+        "CRC32": "710235774",
+        "FileName": "r2_615f6359-cc85-423b-9c9b-ce147eb56b93.png",
+        "Region": "North America",
+        "Type": "Screenshot - Game Title",
+        "URL": "http://images.launchbox-app.com/r2_615f6359-cc85-423b-9c9b-ce147eb56b93.png"
+      },
+      {
+        "CRC32": "3252098460",
+        "FileName": "r2_566e912d-6167-4e74-b6aa-cc4ae6aa5b75.png",
+        "Region": "North America",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_566e912d-6167-4e74-b6aa-cc4ae6aa5b75.png"
+      },
+      {
+        "CRC32": "1281597202",
+        "FileName": "r2_79cddcb4-543a-4164-9f57-55a3539117d8.png",
+        "Region": "North America",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_79cddcb4-543a-4164-9f57-55a3539117d8.png"
       }
     ]
   },

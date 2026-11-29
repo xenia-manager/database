@@ -1,13 +1,22 @@
 {
   "Artwork": {
+    "Background": [
+      {
+        "CRC32": "1153633679",
+        "FileName": "r2_81b630dd-db54-4af3-8fdd-3f35b6d6ba03.jpg",
+        "Region": "World",
+        "Type": "Fanart - Background",
+        "URL": "http://images.launchbox-app.com/r2_81b630dd-db54-4af3-8fdd-3f35b6d6ba03.jpg"
+      }
+    ],
     "Box": {
       "3D": [
         {
           "CRC32": "706962141",
-          "FileName": "8f469c65-7366-4d8e-ae0c-4357ac7ba947.png",
+          "FileName": "r2_fd24925e-aba2-4dc2-ad72-9685e9e5b786.png",
           "Region": "North America",
           "Type": "Box - 3D",
-          "URL": "http://images.launchbox-app.com/8f469c65-7366-4d8e-ae0c-4357ac7ba947.png"
+          "URL": "http://images.launchbox-app.com/r2_fd24925e-aba2-4dc2-ad72-9685e9e5b786.png"
         }
       ],
       "Back": [
@@ -17,6 +26,13 @@
           "Region": "Germany",
           "Type": "Box - Back",
           "URL": "http://images.launchbox-app.com/r2_7280190e-22ce-4e0c-93d2-cf8ef9a2b31b.jpg"
+        },
+        {
+          "CRC32": "1946021880",
+          "FileName": "r2_9f752f1b-56db-4905-8ebc-f8bc4e6f0088.jpg",
+          "Region": "North America",
+          "Type": "Box - Back",
+          "URL": "http://images.launchbox-app.com/r2_9f752f1b-56db-4905-8ebc-f8bc4e6f0088.jpg"
         }
       ],
       "Front": [
@@ -41,23 +57,109 @@
           "Type": "Box - Front",
           "URL": "http://images.launchbox-app.com/03a93dd7-2790-4c7d-bbac-427a2065cdbe.jpg"
         }
+      ],
+      "Spine": [
+        {
+          "CRC32": "4096128995",
+          "FileName": "r2_3bebbcb2-6b3e-4a9a-9530-42c4752ded09.jpg",
+          "Region": "North America",
+          "Type": "Box - Spine",
+          "URL": "http://images.launchbox-app.com/r2_3bebbcb2-6b3e-4a9a-9530-42c4752ded09.jpg"
+        }
       ]
     },
     "Disc": [
       {
+        "CRC32": "3400057676",
+        "FileName": "r2_718079c0-ce6e-4206-8d39-393c2953cfa1.png",
+        "Region": "North America",
+        "Type": "Disc",
+        "URL": "http://images.launchbox-app.com/r2_718079c0-ce6e-4206-8d39-393c2953cfa1.png"
+      },
+      {
         "CRC32": "2355914453",
         "FileName": "r2_e5a51e30-e529-4c89-a781-4ce671a72fd0.png",
-        "Region": "Germany",
+        "Region": "World",
         "Type": "Disc",
         "URL": "http://images.launchbox-app.com/r2_e5a51e30-e529-4c89-a781-4ce671a72fd0.png"
+      }
+    ],
+    "Other": [
+      {
+        "CRC32": "2582767293",
+        "FileName": "r2_0e7b8149-7b4f-44d3-964e-75835992f575.png",
+        "Region": "World",
+        "Type": "Clear Logo",
+        "URL": "http://images.launchbox-app.com/r2_0e7b8149-7b4f-44d3-964e-75835992f575.png"
+      }
+    ],
+    "Screenshots": [
+      {
+        "CRC32": "3837330400",
+        "FileName": "r2_003f648d-0758-44d6-817b-7912b9f71503.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Select",
+        "URL": "http://images.launchbox-app.com/r2_003f648d-0758-44d6-817b-7912b9f71503.png"
+      },
+      {
+        "CRC32": "2090289833",
+        "FileName": "r2_cdb8cc66-58f6-4a3f-a2a1-a8a9db68071b.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Select",
+        "URL": "http://images.launchbox-app.com/r2_cdb8cc66-58f6-4a3f-a2a1-a8a9db68071b.png"
+      },
+      {
+        "CRC32": "3100780611",
+        "FileName": "r2_6f3b8093-b516-4f25-9c9d-87eb5e220849.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Title",
+        "URL": "http://images.launchbox-app.com/r2_6f3b8093-b516-4f25-9c9d-87eb5e220849.png"
+      },
+      {
+        "CRC32": "1536386850",
+        "FileName": "r2_222b6f6b-6d0b-4709-949b-7aa94e4551f4.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_222b6f6b-6d0b-4709-949b-7aa94e4551f4.png"
+      },
+      {
+        "CRC32": "2939515524",
+        "FileName": "r2_27235836-3ced-4f2f-8985-302ed956aed4.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_27235836-3ced-4f2f-8985-302ed956aed4.png"
+      },
+      {
+        "CRC32": "2169841643",
+        "FileName": "r2_74242305-3606-49b6-8256-33496a7155ba.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_74242305-3606-49b6-8256-33496a7155ba.png"
+      },
+      {
+        "CRC32": "730986025",
+        "FileName": "r2_b61566cf-e57c-4c22-b0eb-850875c1a9a8.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_b61566cf-e57c-4c22-b0eb-850875c1a9a8.png"
+      },
+      {
+        "CRC32": "2344648142",
+        "FileName": "r2_e64c2322-f32e-413d-a367-429d4d0c4bd9.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_e64c2322-f32e-413d-a367-429d4d0c4bd9.png"
       }
     ]
   },
   "CommunityRating": "4",
   "DatabaseID": "15202",
+  "Developer": "SEGA Studios Australia",
   "ESRB": "E - Everyone",
   "Genres": "Sports",
   "Name": "London 2012: The Official Video Game of the Olympic Games",
-  "Overview": "London 2012: The Official Video Game is the official Olympic video game of the 2012 Summer Olympics in London. It was published by Sega and developed by Sega Studios Australia, making this the first Olympics title to be developed in-house by Sega.\nIt is also the second official video game based on the 2012 Olympics, the other being Mario & Sonic at the London 2012 Olympic Games.\nThe game features an online mode for players wishing to compete with other challengers worldwide. The \"national pride\" is a ranking system in the online mode, where the players have the possibility to collect medals for their favorite country.[1]\nIt is compatible with PlayStation Move and Xbox Kinect for certain events in the party mode.[2]\nLondon 2012 is the first olympic video game that includes cooperative events in the local multiplayer mode.",
-  "ReleaseDate": "2012-06-26"
+  "Overview": "London 2012 is the officially licensed game of the Olympic Games 2012 in London. However, the license only affects the locations, the athletes are fake. With the editor, names and the optical appearance can be changed.\n\nThe game features a variety of sports events (full list below), which play out as mini games. Each mini game type has different demands to the player, e.g. quick time events, punching a button as fast as possible, punching a button rhythmically or pressing a button at the correct time to trigger an action. In some disciplines, the player has limited control over the athlete's movements, e.g. table tennis or beach volleyball. In single player mode, the player starts in all disciplines with one nation, and in multiplayer mode there are a few rule adjustments.\n\nThe console versions support movement controls during multiplayer.\n\nThe disciplines are:\n\nAthletics (100m, 200m, 400m, 110m Hurdles, Javelin Throw, Shot Put, Discus Throw, Long Jump, Triple Jump)\nShooting (25m Rapid Fire Pistol, Skeet)\nArchery (Archery Individual, Archery Team)\nSwimming (50m Freestyle, 100m Freestyle, 100m Backstroke, 100m Butterfly, 100m Breaststroke)\nDiving (3m Springboard, 3m Springboard Synchronised, 10m Platform, 10m Platform Synchronized)\nGymnastics (Vault, Trampoline)\nCanoe Slalom (K1 Kayak Single)\nCycling (Keirin)\nWeightlifting\nTable Tennis\nBeach Volleyball\nRowing (Single Sculls)",
+  "Publisher": "Sega",
+  "ReleaseDate": "2012-06-26",
+  "WikipediaURL": "https://en.wikipedia.org/wiki/London_2012_(video_game)"
 }

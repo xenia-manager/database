@@ -7442,7 +7442,7 @@
     "issue": 749,
     "id": "4E4D0859",
     "title": "Tekken Tag Tournament 2",
-    "updated": "2026-11-06T09:06:24Z",
+    "updated": "2026-11-29T00:00:38Z",
     "state": "Playable",
     "labels": {
       "state": [
@@ -15826,17 +15826,17 @@
     "issue": 220,
     "id": "4E4D0801",
     "title": "Inversion",
-    "updated": "2026-11-04T18:19:27Z",
-    "state": "Gameplay",
+    "updated": "2026-11-28T22:25:23Z",
+    "state": "Playable",
     "labels": {
       "state": [
-        "state-gameplay"
+        "state-playable"
       ],
       "others": [
         "tech-engine-saber3d",
         "gpu-readback",
         "gpu-viz-query",
-        "crash-always"
+        "requires_render_target_rov_fsi"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/220"
