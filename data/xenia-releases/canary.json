@@ -1,5 +1,110 @@
 [
   {
+    "tag_name": "0cdc8c4",
+    "target_commitish": "0cdc8c4154edd4e127ccfa730d887362becc432f",
+    "published_at": "2026-11-30T19:35:06Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/0cdc8c4",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/0cdc8c4154edd4e127ccfa730d887362becc432f",
+    "changelog": {
+      "title": "0cdc8c4_canary_experimental",
+      "changes": "- [Base] Fall back to the user folder for the log (`0cdc8c4`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/dedd972...0cdc8c4"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/0cdc8c4/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/0cdc8c4/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "dedd972",
+    "target_commitish": "dedd972b94a358ea11acad420292013ec2fbb78b",
+    "published_at": "2026-11-30T18:46:27Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/dedd972",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/dedd972b94a358ea11acad420292013ec2fbb78b",
+    "changelog": {
+      "title": "dedd972_canary_experimental",
+      "changes": "- [App] Save screenshots under the storage root (`dedd972`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/5c1c229...dedd972"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/dedd972/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/dedd972/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "5c1c229",
+    "target_commitish": "5c1c2291dfe6578025af58b9ac16c5a7fe166a37",
+    "published_at": "2026-11-30T17:19:17Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5c1c229",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/5c1c2291dfe6578025af58b9ac16c5a7fe166a37",
+    "changelog": {
+      "title": "5c1c229_canary_experimental",
+      "changes": "- [Base] Grow arena chunks to fit large allocations (`5c1c229`)\n- [Vulkan] Fix pipeline storage invalidation and cache recreation race (`cfd00b4`)\n- [UI] Support launching files dropped onto the window on Linux (`8836d62`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/84c5231...5c1c229"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/5c1c229/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/5c1c229/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "84c5231",
+    "target_commitish": "84c5231e36b4e7ad340c0a3a60b1434bde284aac",
+    "published_at": "2026-11-30T16:46:19Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/84c5231",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/84c5231e36b4e7ad340c0a3a60b1434bde284aac",
+    "changelog": {
+      "title": "84c5231_canary_experimental",
+      "changes": "- [Misc] Replace C-style casts with reinterpret_cast (`84c5231`)\n- [Misc] Use nullptr instead of NULL and 0 for pointers (`5330a03`)\n- [Misc] Use = default for special members that do nothing (`38a13aa`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/9243ee5...84c5231"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/84c5231/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/84c5231/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "9243ee5",
+    "target_commitish": "9243ee565831881252a9cf3f89b37f83f4f5164d",
+    "published_at": "2026-11-30T16:09:50Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/9243ee5",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/9243ee565831881252a9cf3f89b37f83f4f5164d",
+    "changelog": {
+      "title": "9243ee5_canary_experimental",
+      "changes": "- [VFS] Give ZArchive files the archive's modified time (`9243ee5`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/7cc698c...9243ee5"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/9243ee5/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/9243ee5/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "7cc698c",
     "target_commitish": "7cc698cf29f17ecd5d6be51b65f845283382f7f0",
     "published_at": "2026-11-30T02:17:07Z",

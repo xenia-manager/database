@@ -1,5 +1,19 @@
 [
   {
+    "issue": 1270,
+    "id": "58410A67",
+    "title": "Dust: An Elysian Tail",
+    "updated": "2026-11-30T20:11:40Z",
+    "state": "Unplayable",
+    "labels": {
+      "state": [
+        "state-crash-xna-WONTFIX"
+      ],
+      "others": []
+    },
+    "url": "https://github.com/xenia-canary/game-compatibility/issues/1270"
+  },
+  {
     "issue": 1269,
     "id": "4541094E",
     "title": "NCAA Football 12",
@@ -1339,7 +1353,7 @@
     "issue": 1169,
     "id": "00000000",
     "title": "Aurora Dashboard",
-    "updated": "2026-10-19T19:39:23Z",
+    "updated": "2026-11-30T10:46:31Z",
     "state": "Unknown",
     "labels": {
       "state": [],
@@ -7363,14 +7377,16 @@
     "issue": 754,
     "id": "4343081F",
     "title": "Dead Rising 2: Off the Record",
-    "updated": "2026-08-19T17:27:39Z",
+    "updated": "2026-11-30T16:05:28Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "apu-garbage"
+        "apu-garbage",
+        "kernel-save-file-errors",
+        "regression"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/754"
