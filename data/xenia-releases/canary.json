@@ -1,5 +1,110 @@
 [
   {
+    "tag_name": "7cc698c",
+    "target_commitish": "7cc698cf29f17ecd5d6be51b65f845283382f7f0",
+    "published_at": "2026-11-30T02:17:07Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/7cc698c",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/7cc698cf29f17ecd5d6be51b65f845283382f7f0",
+    "changelog": {
+      "title": "7cc698c_canary_experimental",
+      "changes": "- [Misc] Include C++ standard headers instead of the C ones (`7cc698c`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/f2164e0...7cc698c"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7cc698c/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7cc698c/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "f2164e0",
+    "target_commitish": "f2164e049d65b7b516d6a4deeefdd11261b8851c",
+    "published_at": "2026-11-30T01:56:19Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/f2164e0",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/f2164e049d65b7b516d6a4deeefdd11261b8851c",
+    "changelog": {
+      "title": "f2164e0_canary_experimental",
+      "changes": "- [APU] Mark XAudio2 voice callback methods override (`f2164e0`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/b537fc6...f2164e0"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/f2164e0/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/f2164e0/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "b537fc6",
+    "target_commitish": "b537fc607cb04f5a5157d92fe7bca92c056a8b7f",
+    "published_at": "2026-11-30T01:20:54Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/b537fc6",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/b537fc607cb04f5a5157d92fe7bca92c056a8b7f",
+    "changelog": {
+      "title": "b537fc6_canary_experimental",
+      "changes": "- [Build] Launch Visual Studio detached from xb devenv (`b537fc6`)\n- [Build] Install Linux build dependencies in xb setup (`b9a2fda`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/21f1cb8...b537fc6"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/b537fc6/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/b537fc6/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "21f1cb8",
+    "target_commitish": "21f1cb861dcbfcbf566ad3e0f91b5007bc37f7b7",
+    "published_at": "2026-11-29T23:37:25Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/21f1cb8",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/21f1cb861dcbfcbf566ad3e0f91b5007bc37f7b7",
+    "changelog": {
+      "title": "21f1cb8_canary_experimental",
+      "changes": "- [APU] Stop XMP playback when the title is terminated (`21f1cb8`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/12156c9...21f1cb8"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/21f1cb8/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/21f1cb8/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "12156c9",
+    "target_commitish": "12156c95e028e1dcd19b95e5b3d32c39c9dfdb16",
+    "published_at": "2026-11-29T22:41:08Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/12156c9",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/12156c95e028e1dcd19b95e5b3d32c39c9dfdb16",
+    "changelog": {
+      "title": "12156c9_canary_experimental",
+      "changes": "- [UI] Fix Reset window size doing nothing on Linux (`12156c9`)\n- [Build] Fix is_arm returning true on x64 hosts (`953aa0c`)\n- [Build] Print how long xb build took (`21407ac`)\n- [Build] Turn off Wayland in the bundled SDL3 build (`6ab505f`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/1650ca7...12156c9"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/12156c9/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/12156c9/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "1650ca7",
     "target_commitish": "1650ca70437245b312d24af5a1bd7d415e73297b",
     "published_at": "2026-11-29T01:27:59Z",

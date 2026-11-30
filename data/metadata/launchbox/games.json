@@ -26947,7 +26947,7 @@
         }
       ]
     },
-    "CommunityRating": "4.11904761904762",
+    "CommunityRating": "4.08139534883721",
     "DatabaseID": "7572",
     "Developer": "Volition",
     "ESRB": "M - Mature",
@@ -44416,6 +44416,7 @@
         {
           "CRC32": "3356495737",
           "FileName": "c71e9a39-c73b-49ab-9a3b-0e3e1dbd1647.jpg",
+          "Region": "World",
           "Type": "Fanart - Background",
           "URL": "http://images.launchbox-app.com/c71e9a39-c73b-49ab-9a3b-0e3e1dbd1647.jpg"
         },
@@ -44441,6 +44442,7 @@
           {
             "CRC32": "54302204",
             "FileName": "85685c62-13c5-4686-a24c-364af6c24f01.png",
+            "Region": "Europe",
             "Type": "Box - 3D",
             "URL": "http://images.launchbox-app.com/85685c62-13c5-4686-a24c-364af6c24f01.png"
           },
@@ -53176,7 +53178,7 @@
         }
       ]
     },
-    "CommunityRating": "3.97368421052632",
+    "CommunityRating": "3.825",
     "DatabaseID": "11118",
     "Developer": "MercurySteam",
     "ESRB": "M - Mature",
@@ -140205,16 +140207,62 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "1574896535",
+          "FileName": "r2_171e5e55-185d-497a-b7af-5cdd98a82d29.jpg",
+          "Region": "North America",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_171e5e55-185d-497a-b7af-5cdd98a82d29.jpg"
+        }
+      ],
       "Box": {
+        "3D": [
+          {
+            "CRC32": "618329036",
+            "FileName": "r2_05524263-dfa2-468c-ad0b-229cde4825f7.png",
+            "Region": "North America",
+            "Type": "Box - 3D",
+            "URL": "http://images.launchbox-app.com/r2_05524263-dfa2-468c-ad0b-229cde4825f7.png"
+          }
+        ],
+        "Back": [
+          {
+            "CRC32": "1677896544",
+            "FileName": "r2_03bb4255-eb75-42b4-b0f9-7504af2e5e1a.jpg",
+            "Region": "North America",
+            "Type": "Box - Back",
+            "URL": "http://images.launchbox-app.com/r2_03bb4255-eb75-42b4-b0f9-7504af2e5e1a.jpg"
+          }
+        ],
         "Front": [
           {
             "CRC32": "3782912596",
-            "FileName": "841b1e76-c6a0-4dbf-b13c-0bf76aaa390b.jpg",
+            "FileName": "r2_0ce89659-1168-48f5-8098-aa8b23a65c4b.jpg",
+            "Region": "North America",
             "Type": "Box - Front",
-            "URL": "http://images.launchbox-app.com/841b1e76-c6a0-4dbf-b13c-0bf76aaa390b.jpg"
+            "URL": "http://images.launchbox-app.com/r2_0ce89659-1168-48f5-8098-aa8b23a65c4b.jpg"
+          }
+        ],
+        "Spine": [
+          {
+            "CRC32": "3737805971",
+            "FileName": "r2_f028f12c-0b6a-48ff-9888-9bbfdbca6274.jpg",
+            "Region": "North America",
+            "Type": "Box - Spine",
+            "URL": "http://images.launchbox-app.com/r2_f028f12c-0b6a-48ff-9888-9bbfdbca6274.jpg"
           }
         ]
       },
+      "Disc": [
+        {
+          "CRC32": "3296639074",
+          "FileName": "r2_759c38bb-0b37-46b8-9662-b9b2fa6659c0.png",
+          "Region": "North America",
+          "Type": "Disc",
+          "URL": "http://images.launchbox-app.com/r2_759c38bb-0b37-46b8-9662-b9b2fa6659c0.png"
+        }
+      ],
       "Other": [
         {
           "CRC32": "3180462338",
@@ -140222,14 +140270,46 @@
           "Type": "Clear Logo",
           "URL": "http://images.launchbox-app.com/1989da9b-4b0c-4af6-afa9-32b950553d49.png"
         }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "1519031310",
+          "FileName": "r2_61ae60af-0200-4859-9a4d-5c25253f4f96.png",
+          "Region": "North America",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_61ae60af-0200-4859-9a4d-5c25253f4f96.png"
+        },
+        {
+          "CRC32": "2175201936",
+          "FileName": "r2_cda1c0e4-0622-4b6d-8f20-d46479ba2b84.png",
+          "Region": "North America",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_cda1c0e4-0622-4b6d-8f20-d46479ba2b84.png"
+        },
+        {
+          "CRC32": "4093658390",
+          "FileName": "r2_790b3349-f980-453e-bf4f-88c3bb37d810.png",
+          "Region": "North America",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_790b3349-f980-453e-bf4f-88c3bb37d810.png"
+        },
+        {
+          "CRC32": "914624572",
+          "FileName": "r2_e850ab25-ab71-400f-93a3-4fc6df49a3fc.png",
+          "Region": "North America",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_e850ab25-ab71-400f-93a3-4fc6df49a3fc.png"
+        }
       ]
     },
     "CommunityRating": "3.75",
     "DatabaseID": "17923",
+    "Developer": "Behaviour Interactive",
     "ESRB": "E10+ - Everyone 10+",
     "Genres": "Adventure; Sports",
     "Name": "Wipeout: Create & Crash",
     "Overview": "For the first time ever, players can design, play, and share their very own chaotic courses with the all new Course Creator. Choose from easy, medium or hard obstacles and try to beat your course, and then share the unique code with your friends and family! In addition, compete as either fan-favorite or all-new characters in over-the-top new courses like Prehistoric Panic and Wipeouts Ahoy with all new themed obstacles. You can also challenge your friends to reign supreme in side-by-side or team local multiplayer.",
+    "Publisher": "Activision",
     "ReleaseDate": "2013-10-15"
   },
   {
@@ -144243,7 +144323,7 @@
         }
       ]
     },
-    "CommunityRating": "4.25",
+    "CommunityRating": "4.1",
     "DatabaseID": "19580",
     "Developer": "MercurySteam",
     "ESRB": "M - Mature",
@@ -156155,7 +156235,7 @@
         }
       ]
     },
-    "CommunityRating": "3.82142857142857",
+    "CommunityRating": "3.63333333333333",
     "DatabaseID": "23498",
     "Developer": "Mercury Steam Entertainment",
     "ESRB": "M - Mature",
@@ -184278,7 +184358,7 @@
         }
       ]
     },
-    "CommunityRating": "4.27777777777778",
+    "CommunityRating": "4.25",
     "DatabaseID": "162609",
     "Developer": "Cave",
     "ESRB": "Not Rated",
