@@ -1,9 +1,25 @@
 [
   {
+    "issue": 1271,
+    "id": "465607E5",
+    "title": "\u30de\u30d6\u30e9\u30f4 (Muv-Luv)",
+    "updated": "2026-12-01T04:43:45Z",
+    "state": "Gameplay",
+    "labels": {
+      "state": [
+        "state-gameplay"
+      ],
+      "others": [
+        "requires_force_depth_clamp"
+      ]
+    },
+    "url": "https://github.com/xenia-canary/game-compatibility/issues/1271"
+  },
+  {
     "issue": 1270,
     "id": "58410A67",
     "title": "Dust: An Elysian Tail",
-    "updated": "2026-11-30T20:11:40Z",
+    "updated": "2026-12-01T02:14:57Z",
     "state": "Unplayable",
     "labels": {
       "state": [
@@ -13823,7 +13839,7 @@
     "issue": 341,
     "id": "58410B52",
     "title": "Warhammer 40,000: Kill Team",
-    "updated": "2026-11-30T04:48:04Z",
+    "updated": "2026-12-01T01:33:26Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -15877,11 +15893,11 @@
     "issue": 218,
     "id": "584107F8",
     "title": "Lumines Live!",
-    "updated": "2026-05-18T00:14:01Z",
-    "state": "Playable",
+    "updated": "2026-12-01T04:39:49Z",
+    "state": "Gameplay",
     "labels": {
       "state": [
-        "state-playable"
+        "state-gameplay"
       ],
       "others": [
         "gpu-drawing-corrupt"
@@ -18672,11 +18688,11 @@
     "issue": 7,
     "id": "415608E4",
     "title": "Angry Birds Trilogy",
-    "updated": "2026-09-30T22:37:12Z",
-    "state": "Playable",
+    "updated": "2026-12-01T04:37:48Z",
+    "state": "Gameplay",
     "labels": {
       "state": [
-        "state-playable"
+        "state-gameplay"
       ],
       "others": [
         "marketplace-unlisted",
@@ -18748,11 +18764,11 @@
     "issue": 3,
     "id": "584112A5",
     "title": "Brothers",
-    "updated": "2026-10-07T15:28:32Z",
-    "state": "Playable",
+    "updated": "2026-12-01T04:38:23Z",
+    "state": "Gameplay",
     "labels": {
       "state": [
-        "state-playable"
+        "state-gameplay"
       ],
       "others": [
         "tech-engine-unreal"
