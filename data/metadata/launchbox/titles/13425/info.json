@@ -1,27 +1,47 @@
 {
   "Artwork": {
+    "Background": [
+      {
+        "CRC32": "1680449408",
+        "FileName": "r2_a7b4578e-24b4-4184-9264-e20d82eedb10.jpg",
+        "Region": "World",
+        "Type": "Fanart - Background",
+        "URL": "http://images.launchbox-app.com/r2_a7b4578e-24b4-4184-9264-e20d82eedb10.jpg"
+      }
+    ],
     "Box": {
       "3D": [
         {
           "CRC32": "656595514",
           "FileName": "d8645d33-119a-4bc5-b9e4-60229c571960.png",
+          "Region": "North America",
           "Type": "Box - 3D",
           "URL": "http://images.launchbox-app.com/d8645d33-119a-4bc5-b9e4-60229c571960.png"
         }
       ],
       "Front": [
         {
-          "CRC32": "3345617471",
-          "FileName": "2bdda139-a267-4e51-96f9-f6cb0b45d577.jpg",
-          "Type": "Box - Front",
-          "URL": "http://images.launchbox-app.com/2bdda139-a267-4e51-96f9-f6cb0b45d577.jpg"
-        },
-        {
           "CRC32": "2334964990",
           "FileName": "r2_ae1354ff-86aa-4a24-8af9-a5b8e176fd75.jpg",
           "Region": "Germany",
           "Type": "Box - Front",
           "URL": "http://images.launchbox-app.com/r2_ae1354ff-86aa-4a24-8af9-a5b8e176fd75.jpg"
+        },
+        {
+          "CRC32": "3345617471",
+          "FileName": "r2_2a78f2ce-48a0-4735-b37a-a5476ffaab65.jpg",
+          "Region": "North America",
+          "Type": "Box - Front",
+          "URL": "http://images.launchbox-app.com/r2_2a78f2ce-48a0-4735-b37a-a5476ffaab65.jpg"
+        }
+      ],
+      "Spine": [
+        {
+          "CRC32": "3502858154",
+          "FileName": "r2_941d1f9e-7845-4090-a988-94ed0d3ae658.jpg",
+          "Region": "North America",
+          "Type": "Box - Spine",
+          "URL": "http://images.launchbox-app.com/r2_941d1f9e-7845-4090-a988-94ed0d3ae658.jpg"
         }
       ]
     },
@@ -33,12 +53,55 @@
         "Type": "Disc",
         "URL": "http://images.launchbox-app.com/9cbd8c47-50ea-4cce-a448-801f886f2717.png"
       }
+    ],
+    "Other": [
+      {
+        "CRC32": "352779776",
+        "FileName": "r2_fc6ef4fc-ab97-453a-b9a6-8178c3b84b80.png",
+        "Region": "World",
+        "Type": "Clear Logo",
+        "URL": "http://images.launchbox-app.com/r2_fc6ef4fc-ab97-453a-b9a6-8178c3b84b80.png"
+      }
+    ],
+    "Screenshots": [
+      {
+        "CRC32": "2785040320",
+        "FileName": "r2_21e70b2d-fd8b-4e3d-bb69-623d07e81a9a.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Select",
+        "URL": "http://images.launchbox-app.com/r2_21e70b2d-fd8b-4e3d-bb69-623d07e81a9a.png"
+      },
+      {
+        "CRC32": "1334650098",
+        "FileName": "r2_0d4c9134-cfce-449e-81fe-63ea2369460a.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Title",
+        "URL": "http://images.launchbox-app.com/r2_0d4c9134-cfce-449e-81fe-63ea2369460a.png"
+      },
+      {
+        "CRC32": "595292758",
+        "FileName": "r2_21f1cee5-28f9-44f0-bb8d-c54920994527.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_21f1cee5-28f9-44f0-bb8d-c54920994527.png"
+      },
+      {
+        "CRC32": "4018288978",
+        "FileName": "r2_f4090e68-c288-4a25-b522-9becd2a451cc.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_f4090e68-c288-4a25-b522-9becd2a451cc.png"
+      }
     ]
   },
   "CommunityRating": "2",
   "DatabaseID": "13425",
-  "Genres": null,
+  "Developer": "Black Hole Entertainment",
+  "ESRB": "M - Mature",
+  "Genres": "Strategy",
   "Name": "Warhammer: Battle March",
   "Overview": "Warhammer: Mark of Chaos - Battle March is the Xbox 360 version of the Windows-only game Warhammer: Mark of Chaos slipstreamed with the Windows-only expansion Warhammer: Mark of Chaos - Battle March. For the Xbox 360 version of the game both were combined into a single release and they are not available separately for the platform.",
-  "ReleaseDate": "2008-09-02"
+  "Publisher": "Bandai Namco Games",
+  "ReleaseDate": "2008-09-02",
+  "WikipediaURL": "https://en.wikipedia.org/wiki/Warhammer:_Mark_of_Chaos"
 }

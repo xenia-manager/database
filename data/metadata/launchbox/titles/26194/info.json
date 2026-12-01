@@ -13,9 +13,10 @@
       "3D": [
         {
           "CRC32": "3118307750",
-          "FileName": "6fc6433d-34c0-4885-8bf8-ff7167d66aa9.png",
+          "FileName": "r2_4e5b5ec0-74a6-474a-a0df-ac197bc1e86d.png",
+          "Region": "North America",
           "Type": "Box - 3D",
-          "URL": "http://images.launchbox-app.com/6fc6433d-34c0-4885-8bf8-ff7167d66aa9.png"
+          "URL": "http://images.launchbox-app.com/r2_4e5b5ec0-74a6-474a-a0df-ac197bc1e86d.png"
         }
       ],
       "Back": [
@@ -32,15 +33,16 @@
           "Region": "Germany",
           "Type": "Box - Back",
           "URL": "http://images.launchbox-app.com/r2_c120186f-5bb3-42e4-83f3-bf9e010702bc.jpg"
+        },
+        {
+          "CRC32": "988040344",
+          "FileName": "r2_a08c5622-7833-4cc1-b2f1-0a6c426d748c.jpg",
+          "Region": "North America",
+          "Type": "Box - Back",
+          "URL": "http://images.launchbox-app.com/r2_a08c5622-7833-4cc1-b2f1-0a6c426d748c.jpg"
         }
       ],
       "Front": [
-        {
-          "CRC32": "464295211",
-          "FileName": "fd16005d-6ec0-4f39-9d31-a9e49a0d902f.jpg",
-          "Type": "Box - Front",
-          "URL": "http://images.launchbox-app.com/fd16005d-6ec0-4f39-9d31-a9e49a0d902f.jpg"
-        },
         {
           "CRC32": "2115384485",
           "FileName": "r2_29f594b1-13e9-4792-b79d-46d664b2b1e9.jpg",
@@ -54,6 +56,13 @@
           "Region": "Germany",
           "Type": "Box - Front",
           "URL": "http://images.launchbox-app.com/r2_1577af8e-5fd9-4e87-bf8c-4e996d0fe124.jpg"
+        },
+        {
+          "CRC32": "464295211",
+          "FileName": "r2_6ff58eaa-5039-4687-953d-403e5dfd4b90.jpg",
+          "Region": "North America",
+          "Type": "Box - Front",
+          "URL": "http://images.launchbox-app.com/r2_6ff58eaa-5039-4687-953d-403e5dfd4b90.jpg"
         }
       ],
       "Spine": [
@@ -63,6 +72,13 @@
           "Region": "Europe",
           "Type": "Box - Spine",
           "URL": "http://images.launchbox-app.com/r2_f88720de-5049-490f-8f26-0d97db712143.jpg"
+        },
+        {
+          "CRC32": "650445801",
+          "FileName": "r2_51abd64d-cdd8-485f-bba2-075805ed9017.jpg",
+          "Region": "North America",
+          "Type": "Box - Spine",
+          "URL": "http://images.launchbox-app.com/r2_51abd64d-cdd8-485f-bba2-075805ed9017.jpg"
         }
       ]
     },
@@ -102,16 +118,62 @@
         "FileName": "ce0316c0-7d6b-4810-9b2d-74b314270b99.png",
         "Type": "Clear Logo",
         "URL": "http://images.launchbox-app.com/ce0316c0-7d6b-4810-9b2d-74b314270b99.png"
+      },
+      {
+        "CRC32": "2629053758",
+        "FileName": "r2_a25fa56b-c962-4153-a992-8a85c1bdb334.png",
+        "Region": "World",
+        "Type": "Clear Logo",
+        "URL": "http://images.launchbox-app.com/r2_a25fa56b-c962-4153-a992-8a85c1bdb334.png"
+      }
+    ],
+    "Screenshots": [
+      {
+        "CRC32": "3285096906",
+        "FileName": "r2_b3758bad-9d03-4cc9-85a0-dcb7cead8057.png",
+        "Region": "World",
+        "Type": "Screenshot - Game Title",
+        "URL": "http://images.launchbox-app.com/r2_b3758bad-9d03-4cc9-85a0-dcb7cead8057.png"
+      },
+      {
+        "CRC32": "2351775093",
+        "FileName": "r2_21b24c25-7993-4e15-9f73-b7b766a4d108.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_21b24c25-7993-4e15-9f73-b7b766a4d108.png"
+      },
+      {
+        "CRC32": "177663917",
+        "FileName": "r2_5e2ffbfe-3a8e-4508-888d-df4d3b9b8147.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_5e2ffbfe-3a8e-4508-888d-df4d3b9b8147.png"
+      },
+      {
+        "CRC32": "1537923616",
+        "FileName": "r2_645a388e-613f-4873-8851-a02063b4dde4.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_645a388e-613f-4873-8851-a02063b4dde4.png"
+      },
+      {
+        "CRC32": "3909835186",
+        "FileName": "r2_f46776b3-1913-48d5-884b-adf0af7d0542.png",
+        "Region": "World",
+        "Type": "Screenshot - Gameplay",
+        "URL": "http://images.launchbox-app.com/r2_f46776b3-1913-48d5-884b-adf0af7d0542.png"
       }
     ]
   },
   "CommunityRating": "2.57142857142857",
   "DatabaseID": "26194",
   "Developer": "Visceral Games",
+  "ESRB": "M - Mature",
   "Genres": "Shooter",
   "Name": "Battlefield: Hardline",
   "Overview": "Battlefield Hardline is a first-person shooter video game developed by Visceral Games in collaboration with EA Digital Illusions CE and published by Electronic Arts. It was released in March 2015 for Microsoft Windows, PlayStation 3, PlayStation 4, Xbox 360 and Xbox One. Unlike the previous games in the Battlefield series, Hardline focuses on crime, heist and policing elements instead of military warfare.\n\nUpon release, the game received a mixed critical reception, with critics praising the game's multiplayer mode, voice acting and accessibility, while criticizing the game's plot, stealth and narrative.",
   "Publisher": "Electronic Arts",
   "ReleaseDate": "2015-03-17",
-  "VideoURL": "http://www.youtube.com/watch?v=O0TfCQAQJAE"
+  "VideoURL": "http://www.youtube.com/watch?v=O0TfCQAQJAE",
+  "WikipediaURL": "https://en.wikipedia.org/wiki/Battlefield_Hardline"
 }

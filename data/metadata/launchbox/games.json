@@ -1128,7 +1128,7 @@
         }
       ]
     },
-    "CommunityRating": "4.39230769230769",
+    "CommunityRating": "4.38636363636364",
     "DatabaseID": "39",
     "Developer": "Mistwalker",
     "ESRB": "T - Teen",
@@ -2576,7 +2576,7 @@
         }
       ]
     },
-    "CommunityRating": "3.77777777777778",
+    "CommunityRating": "3.80555555555556",
     "DatabaseID": "95",
     "Developer": "Bizarre Creations",
     "ESRB": "E - Everyone",
@@ -19300,7 +19300,7 @@
         }
       ]
     },
-    "CommunityRating": "4.31944444444444",
+    "CommunityRating": "4.31651376146789",
     "DatabaseID": "7481",
     "Developer": "Epic Games",
     "ESRB": "M - Mature",
@@ -86171,28 +86171,48 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "1680449408",
+          "FileName": "r2_a7b4578e-24b4-4184-9264-e20d82eedb10.jpg",
+          "Region": "World",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_a7b4578e-24b4-4184-9264-e20d82eedb10.jpg"
+        }
+      ],
       "Box": {
         "3D": [
           {
             "CRC32": "656595514",
             "FileName": "d8645d33-119a-4bc5-b9e4-60229c571960.png",
+            "Region": "North America",
             "Type": "Box - 3D",
             "URL": "http://images.launchbox-app.com/d8645d33-119a-4bc5-b9e4-60229c571960.png"
           }
         ],
         "Front": [
           {
-            "CRC32": "3345617471",
-            "FileName": "2bdda139-a267-4e51-96f9-f6cb0b45d577.jpg",
-            "Type": "Box - Front",
-            "URL": "http://images.launchbox-app.com/2bdda139-a267-4e51-96f9-f6cb0b45d577.jpg"
-          },
-          {
             "CRC32": "2334964990",
             "FileName": "r2_ae1354ff-86aa-4a24-8af9-a5b8e176fd75.jpg",
             "Region": "Germany",
             "Type": "Box - Front",
             "URL": "http://images.launchbox-app.com/r2_ae1354ff-86aa-4a24-8af9-a5b8e176fd75.jpg"
+          },
+          {
+            "CRC32": "3345617471",
+            "FileName": "r2_2a78f2ce-48a0-4735-b37a-a5476ffaab65.jpg",
+            "Region": "North America",
+            "Type": "Box - Front",
+            "URL": "http://images.launchbox-app.com/r2_2a78f2ce-48a0-4735-b37a-a5476ffaab65.jpg"
+          }
+        ],
+        "Spine": [
+          {
+            "CRC32": "3502858154",
+            "FileName": "r2_941d1f9e-7845-4090-a988-94ed0d3ae658.jpg",
+            "Region": "North America",
+            "Type": "Box - Spine",
+            "URL": "http://images.launchbox-app.com/r2_941d1f9e-7845-4090-a988-94ed0d3ae658.jpg"
           }
         ]
       },
@@ -86204,14 +86224,57 @@
           "Type": "Disc",
           "URL": "http://images.launchbox-app.com/9cbd8c47-50ea-4cce-a448-801f886f2717.png"
         }
+      ],
+      "Other": [
+        {
+          "CRC32": "352779776",
+          "FileName": "r2_fc6ef4fc-ab97-453a-b9a6-8178c3b84b80.png",
+          "Region": "World",
+          "Type": "Clear Logo",
+          "URL": "http://images.launchbox-app.com/r2_fc6ef4fc-ab97-453a-b9a6-8178c3b84b80.png"
+        }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "2785040320",
+          "FileName": "r2_21e70b2d-fd8b-4e3d-bb69-623d07e81a9a.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_21e70b2d-fd8b-4e3d-bb69-623d07e81a9a.png"
+        },
+        {
+          "CRC32": "1334650098",
+          "FileName": "r2_0d4c9134-cfce-449e-81fe-63ea2369460a.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_0d4c9134-cfce-449e-81fe-63ea2369460a.png"
+        },
+        {
+          "CRC32": "595292758",
+          "FileName": "r2_21f1cee5-28f9-44f0-bb8d-c54920994527.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_21f1cee5-28f9-44f0-bb8d-c54920994527.png"
+        },
+        {
+          "CRC32": "4018288978",
+          "FileName": "r2_f4090e68-c288-4a25-b522-9becd2a451cc.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_f4090e68-c288-4a25-b522-9becd2a451cc.png"
+        }
       ]
     },
     "CommunityRating": "2",
     "DatabaseID": "13425",
-    "Genres": null,
+    "Developer": "Black Hole Entertainment",
+    "ESRB": "M - Mature",
+    "Genres": "Strategy",
     "Name": "Warhammer: Battle March",
     "Overview": "Warhammer: Mark of Chaos - Battle March is the Xbox 360 version of the Windows-only game Warhammer: Mark of Chaos slipstreamed with the Windows-only expansion Warhammer: Mark of Chaos - Battle March. For the Xbox 360 version of the game both were combined into a single release and they are not available separately for the platform.",
-    "ReleaseDate": "2008-09-02"
+    "Publisher": "Bandai Namco Games",
+    "ReleaseDate": "2008-09-02",
+    "WikipediaURL": "https://en.wikipedia.org/wiki/Warhammer:_Mark_of_Chaos"
   },
   {
     "Artwork": {
@@ -88246,14 +88309,23 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "2805873288",
+          "FileName": "r2_d6a6bc1d-eb82-4ab3-90c5-19f5e312e81c.jpg",
+          "Region": "World",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_d6a6bc1d-eb82-4ab3-90c5-19f5e312e81c.jpg"
+        }
+      ],
       "Box": {
         "3D": [
           {
             "CRC32": "2555621780",
-            "FileName": "ed2e3db7-873e-403e-bdae-89e47b6fe291.png",
+            "FileName": "r2_34d86707-5e93-48fd-925d-ea99e59a2845.png",
             "Region": "North America",
             "Type": "Box - 3D",
-            "URL": "http://images.launchbox-app.com/ed2e3db7-873e-403e-bdae-89e47b6fe291.png"
+            "URL": "http://images.launchbox-app.com/r2_34d86707-5e93-48fd-925d-ea99e59a2845.png"
           }
         ],
         "Back": [
@@ -88270,6 +88342,13 @@
             "Region": "Germany",
             "Type": "Box - Back",
             "URL": "http://images.launchbox-app.com/r2_72245004-6c17-404e-809b-6bfe28af575c.jpg"
+          },
+          {
+            "CRC32": "401589131",
+            "FileName": "r2_f2d14b06-ea84-4fa1-b6af-695182772fa4.jpg",
+            "Region": "North America",
+            "Type": "Box - Back",
+            "URL": "http://images.launchbox-app.com/r2_f2d14b06-ea84-4fa1-b6af-695182772fa4.jpg"
           }
         ],
         "Front": [
@@ -88289,10 +88368,10 @@
           },
           {
             "CRC32": "997571880",
-            "FileName": "28e0b387-20ce-4575-8ec1-d85dcf926e93.jpg",
+            "FileName": "r2_c8aecd59-360b-4a1d-a97c-6f41a70a992e.jpg",
             "Region": "North America",
             "Type": "Box - Front",
-            "URL": "http://images.launchbox-app.com/28e0b387-20ce-4575-8ec1-d85dcf926e93.jpg"
+            "URL": "http://images.launchbox-app.com/r2_c8aecd59-360b-4a1d-a97c-6f41a70a992e.jpg"
           }
         ],
         "Spine": [
@@ -88302,6 +88381,13 @@
             "Region": "Europe",
             "Type": "Box - Spine",
             "URL": "http://images.launchbox-app.com/r2_551034d4-2611-49a4-aa8d-efa1095ddfbd.jpg"
+          },
+          {
+            "CRC32": "1579016037",
+            "FileName": "r2_a63f303a-5077-4bae-8711-ca0fbcf04fa8.jpg",
+            "Region": "North America",
+            "Type": "Box - Spine",
+            "URL": "http://images.launchbox-app.com/r2_a63f303a-5077-4bae-8711-ca0fbcf04fa8.jpg"
           }
         ]
       },
@@ -88311,6 +88397,13 @@
           "FileName": "3e51de59-a8bb-4c8a-ab18-68aa238a3e78.png",
           "Type": "Disc",
           "URL": "http://images.launchbox-app.com/3e51de59-a8bb-4c8a-ab18-68aa238a3e78.png"
+        },
+        {
+          "CRC32": "2562905795",
+          "FileName": "r2_d966418b-4fc4-43d1-a0e6-4e8444ee03ee.png",
+          "Region": "North America",
+          "Type": "Disc",
+          "URL": "http://images.launchbox-app.com/r2_d966418b-4fc4-43d1-a0e6-4e8444ee03ee.png"
         }
       ],
       "Other": [
@@ -88320,6 +88413,50 @@
           "Region": "World",
           "Type": "Clear Logo",
           "URL": "http://images.launchbox-app.com/r2_0ef45c4a-ae76-48c3-94ea-41686f0ab7d8.png"
+        }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "1959348101",
+          "FileName": "r2_270bddc7-b9da-493a-95c5-9033af3e27ee.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_270bddc7-b9da-493a-95c5-9033af3e27ee.png"
+        },
+        {
+          "CRC32": "675234551",
+          "FileName": "r2_c0e35cb0-75b8-472b-a63d-988926c49c1e.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_c0e35cb0-75b8-472b-a63d-988926c49c1e.png"
+        },
+        {
+          "CRC32": "3745846442",
+          "FileName": "r2_4e33e001-ace7-4160-a40a-b65dd04df82b.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_4e33e001-ace7-4160-a40a-b65dd04df82b.png"
+        },
+        {
+          "CRC32": "46424020",
+          "FileName": "r2_57740bbf-9da0-47d7-9b18-de78d8c208b0.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_57740bbf-9da0-47d7-9b18-de78d8c208b0.png"
+        },
+        {
+          "CRC32": "2217273717",
+          "FileName": "r2_68b92b23-ede4-40df-81f4-779d98e0557e.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_68b92b23-ede4-40df-81f4-779d98e0557e.png"
+        },
+        {
+          "CRC32": "3855777313",
+          "FileName": "r2_92e05585-8c2e-4fe8-bab4-2d89ea1ff643.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_92e05585-8c2e-4fe8-bab4-2d89ea1ff643.png"
         }
       ]
     },
@@ -89865,6 +90002,15 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "3156333024",
+          "FileName": "r2_ee5fd565-811d-4d3d-b6ef-d68b0a9ecf41.jpg",
+          "Region": "World",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_ee5fd565-811d-4d3d-b6ef-d68b0a9ecf41.jpg"
+        }
+      ],
       "Box": {
         "3D": [
           {
@@ -89925,14 +90071,55 @@
           "Type": "Clear Logo",
           "URL": "http://images.launchbox-app.com/16e300df-3c34-4c7c-b1e3-e6dc223593ee.png"
         }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "2551578632",
+          "FileName": "r2_289f68f2-6f93-43ee-b2cf-6145eefa7312.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_289f68f2-6f93-43ee-b2cf-6145eefa7312.png"
+        },
+        {
+          "CRC32": "2267996563",
+          "FileName": "r2_8985e084-9dc0-4190-97ae-1f672533326d.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_8985e084-9dc0-4190-97ae-1f672533326d.png"
+        },
+        {
+          "CRC32": "2752876964",
+          "FileName": "r2_5045c33b-0b9f-48db-a62d-d2a680f01933.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_5045c33b-0b9f-48db-a62d-d2a680f01933.png"
+        },
+        {
+          "CRC32": "1560745355",
+          "FileName": "r2_231343fc-934d-4423-8d7a-d991d943819b.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_231343fc-934d-4423-8d7a-d991d943819b.png"
+        },
+        {
+          "CRC32": "4080337996",
+          "FileName": "r2_fdeb3d01-c108-4947-be95-0dd410e8c082.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_fdeb3d01-c108-4947-be95-0dd410e8c082.png"
+        }
       ]
     },
     "CommunityRating": "1",
     "DatabaseID": "13714",
+    "Developer": "Visual Concepts",
+    "ESRB": "E - Everyone",
     "Genres": "Sports",
     "Name": "NBA 2K6",
     "Overview": "NBA 2K6 is a simulation that lets you play as a professional basketball player both on and off the court. Build a player and take him through training camps, competitions and NBA games. The more successful you are, the more you can customize a player's home, buy music, unlock minigames, and land an endorsement deal. The game also includes a comprehensive franchise modeand online play. Different players and coaches exhibit different personalities and tendencies, adding depth to the team-building process.",
-    "ReleaseDate": "2005-11-16"
+    "Publisher": "2K Sports",
+    "ReleaseDate": "2005-11-16",
+    "WikipediaURL": "https://en.wikipedia.org/wiki/NBA_2K6"
   },
   {
     "Artwork": {
@@ -111004,6 +111191,15 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "1805889799",
+          "FileName": "r2_f82d8719-96b4-4287-9c02-22916b4f1ce0.jpg",
+          "Region": "World",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_f82d8719-96b4-4287-9c02-22916b4f1ce0.jpg"
+        }
+      ],
       "Banner": [
         {
           "CRC32": "2628959594",
@@ -111019,6 +111215,13 @@
             "FileName": "4660de55-6dbe-46f8-9193-09e4822e6537.png",
             "Type": "Box - 3D",
             "URL": "http://images.launchbox-app.com/4660de55-6dbe-46f8-9193-09e4822e6537.png"
+          },
+          {
+            "CRC32": "1984494765",
+            "FileName": "r2_7185a488-96a6-40a3-96f8-a04b56870005.png",
+            "Region": "North America",
+            "Type": "Box - 3D",
+            "URL": "http://images.launchbox-app.com/r2_7185a488-96a6-40a3-96f8-a04b56870005.png"
           }
         ],
         "Back": [
@@ -111030,10 +111233,10 @@
           },
           {
             "CRC32": "4217997414",
-            "FileName": "daa64824-e95d-45f2-8096-1c9151adf9c6.jpg",
+            "FileName": "r2_e9509139-2177-43d2-9871-f950b98e2bd2.jpg",
             "Region": "North America",
             "Type": "Box - Back",
-            "URL": "http://images.launchbox-app.com/daa64824-e95d-45f2-8096-1c9151adf9c6.jpg"
+            "URL": "http://images.launchbox-app.com/r2_e9509139-2177-43d2-9871-f950b98e2bd2.jpg"
           }
         ],
         "Front": [
@@ -111087,9 +111290,10 @@
       "Other": [
         {
           "CRC32": "653928890",
-          "FileName": "99c2176c-18c6-494e-bd6f-a2ae125dca34.png",
+          "FileName": "r2_6886baee-3252-4083-b6aa-290bb2f33d64.png",
+          "Region": "World",
           "Type": "Clear Logo",
-          "URL": "http://images.launchbox-app.com/99c2176c-18c6-494e-bd6f-a2ae125dca34.png"
+          "URL": "http://images.launchbox-app.com/r2_6886baee-3252-4083-b6aa-290bb2f33d64.png"
         }
       ],
       "Screenshots": [
@@ -111133,7 +111337,8 @@
     "Name": "Beijing 2008",
     "Overview": "Game modes include practice, regular competition (where the player can select or deselect each event, for men and women), random events, Decathlon or Heptathlon and of course, the Olympics. While in previous games the Olympics were usually just a set of events, in Beijing 2008 they are much more complex, and feature a game where the player must complete a number of challenges each day with the difficulty level and number of necessary successes increasing progressively. While in the other modes there is a slight slowdown during the technical parts of the events, in Olympic the player must assign points to it, and trigger when required. The player also needs to assign points to other key areas, such as speed, technique or accuracy. Failing to reach the goal for the day forces the player to load the game and try again.",
     "Publisher": "Sega of America",
-    "ReleaseDate": "2008-07-08"
+    "ReleaseDate": "2008-07-08",
+    "WikipediaURL": "https://en.wikipedia.org/wiki/Beijing_2008_(video_game)"
   },
   {
     "Artwork": {
@@ -123928,6 +124133,13 @@
             "Region": "Germany",
             "Type": "Box - Back",
             "URL": "http://images.launchbox-app.com/r2_8ba98b78-a753-431b-a505-cd6b50082401.jpg"
+          },
+          {
+            "CRC32": "1214225621",
+            "FileName": "r2_599abfc7-03df-4e25-862e-ec3d489b5f3a.jpg",
+            "Region": "North America",
+            "Type": "Box - Back",
+            "URL": "http://images.launchbox-app.com/r2_599abfc7-03df-4e25-862e-ec3d489b5f3a.jpg"
           }
         ],
         "Front": [
@@ -123960,6 +124172,13 @@
             "Region": "Europe",
             "Type": "Box - Spine",
             "URL": "http://images.launchbox-app.com/619cee3c-8522-4acb-b75e-97d1fa901f4c.jpg"
+          },
+          {
+            "CRC32": "251599852",
+            "FileName": "r2_85450fb1-dd89-40c1-9be9-476513af0fe3.jpg",
+            "Region": "United States",
+            "Type": "Box - Spine",
+            "URL": "http://images.launchbox-app.com/r2_85450fb1-dd89-40c1-9be9-476513af0fe3.jpg"
           }
         ]
       },
@@ -123978,6 +124197,57 @@
           "FileName": "35820170-ffa3-4797-a27d-e72df00b5090.png",
           "Type": "Clear Logo",
           "URL": "http://images.launchbox-app.com/35820170-ffa3-4797-a27d-e72df00b5090.png"
+        },
+        {
+          "CRC32": "88541980",
+          "FileName": "r2_ee89309f-ff4c-466d-a913-a61937a5f00e.png",
+          "Region": "World",
+          "Type": "Clear Logo",
+          "URL": "http://images.launchbox-app.com/r2_ee89309f-ff4c-466d-a913-a61937a5f00e.png"
+        }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "2614140602",
+          "FileName": "r2_4b8aeb19-61c0-4760-8c4d-9ab550f96c3f.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_4b8aeb19-61c0-4760-8c4d-9ab550f96c3f.png"
+        },
+        {
+          "CRC32": "1388961275",
+          "FileName": "r2_9962d242-0eb6-4e12-8bcd-bcb322db1048.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_9962d242-0eb6-4e12-8bcd-bcb322db1048.png"
+        },
+        {
+          "CRC32": "1076271014",
+          "FileName": "r2_7340e790-45fa-416d-84f6-22b07fd5a210.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_7340e790-45fa-416d-84f6-22b07fd5a210.png"
+        },
+        {
+          "CRC32": "2324739353",
+          "FileName": "r2_34269e83-c82f-402b-a191-1f30f6262454.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_34269e83-c82f-402b-a191-1f30f6262454.png"
+        },
+        {
+          "CRC32": "1845548269",
+          "FileName": "r2_69ffcd8a-7a67-4f23-ab4a-073d1fd97f16.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_69ffcd8a-7a67-4f23-ab4a-073d1fd97f16.png"
+        },
+        {
+          "CRC32": "3879744734",
+          "FileName": "r2_94787552-b198-42d5-8d04-85ee4cd8ae6c.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_94787552-b198-42d5-8d04-85ee4cd8ae6c.png"
         }
       ]
     },
@@ -132360,7 +132630,7 @@
         }
       ]
     },
-    "CommunityRating": "3.71428571428571",
+    "CommunityRating": "3.75",
     "DatabaseID": "16811",
     "Developer": "Electronic Arts Canada",
     "ESRB": "E - Everyone",
@@ -134877,7 +135147,7 @@
         }
       ]
     },
-    "CommunityRating": "4.36206896551724",
+    "CommunityRating": "4.3728813559322",
     "DatabaseID": "17158",
     "Developer": "Mojang",
     "ESRB": "E10+ - Everyone 10+",
@@ -151891,7 +152161,7 @@
         }
       ]
     },
-    "CommunityRating": "3.57407407407407",
+    "CommunityRating": "3.59259259259259",
     "DatabaseID": "21143",
     "Developer": "Arc System Works",
     "ESRB": "T - Teen",
@@ -160289,9 +160559,10 @@
         "3D": [
           {
             "CRC32": "3118307750",
-            "FileName": "6fc6433d-34c0-4885-8bf8-ff7167d66aa9.png",
+            "FileName": "r2_4e5b5ec0-74a6-474a-a0df-ac197bc1e86d.png",
+            "Region": "North America",
             "Type": "Box - 3D",
-            "URL": "http://images.launchbox-app.com/6fc6433d-34c0-4885-8bf8-ff7167d66aa9.png"
+            "URL": "http://images.launchbox-app.com/r2_4e5b5ec0-74a6-474a-a0df-ac197bc1e86d.png"
           }
         ],
         "Back": [
@@ -160308,15 +160579,16 @@
             "Region": "Germany",
             "Type": "Box - Back",
             "URL": "http://images.launchbox-app.com/r2_c120186f-5bb3-42e4-83f3-bf9e010702bc.jpg"
+          },
+          {
+            "CRC32": "988040344",
+            "FileName": "r2_a08c5622-7833-4cc1-b2f1-0a6c426d748c.jpg",
+            "Region": "North America",
+            "Type": "Box - Back",
+            "URL": "http://images.launchbox-app.com/r2_a08c5622-7833-4cc1-b2f1-0a6c426d748c.jpg"
           }
         ],
         "Front": [
-          {
-            "CRC32": "464295211",
-            "FileName": "fd16005d-6ec0-4f39-9d31-a9e49a0d902f.jpg",
-            "Type": "Box - Front",
-            "URL": "http://images.launchbox-app.com/fd16005d-6ec0-4f39-9d31-a9e49a0d902f.jpg"
-          },
           {
             "CRC32": "2115384485",
             "FileName": "r2_29f594b1-13e9-4792-b79d-46d664b2b1e9.jpg",
@@ -160330,6 +160602,13 @@
             "Region": "Germany",
             "Type": "Box - Front",
             "URL": "http://images.launchbox-app.com/r2_1577af8e-5fd9-4e87-bf8c-4e996d0fe124.jpg"
+          },
+          {
+            "CRC32": "464295211",
+            "FileName": "r2_6ff58eaa-5039-4687-953d-403e5dfd4b90.jpg",
+            "Region": "North America",
+            "Type": "Box - Front",
+            "URL": "http://images.launchbox-app.com/r2_6ff58eaa-5039-4687-953d-403e5dfd4b90.jpg"
           }
         ],
         "Spine": [
@@ -160339,6 +160618,13 @@
             "Region": "Europe",
             "Type": "Box - Spine",
             "URL": "http://images.launchbox-app.com/r2_f88720de-5049-490f-8f26-0d97db712143.jpg"
+          },
+          {
+            "CRC32": "650445801",
+            "FileName": "r2_51abd64d-cdd8-485f-bba2-075805ed9017.jpg",
+            "Region": "North America",
+            "Type": "Box - Spine",
+            "URL": "http://images.launchbox-app.com/r2_51abd64d-cdd8-485f-bba2-075805ed9017.jpg"
           }
         ]
       },
@@ -160378,18 +160664,64 @@
           "FileName": "ce0316c0-7d6b-4810-9b2d-74b314270b99.png",
           "Type": "Clear Logo",
           "URL": "http://images.launchbox-app.com/ce0316c0-7d6b-4810-9b2d-74b314270b99.png"
+        },
+        {
+          "CRC32": "2629053758",
+          "FileName": "r2_a25fa56b-c962-4153-a992-8a85c1bdb334.png",
+          "Region": "World",
+          "Type": "Clear Logo",
+          "URL": "http://images.launchbox-app.com/r2_a25fa56b-c962-4153-a992-8a85c1bdb334.png"
+        }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "3285096906",
+          "FileName": "r2_b3758bad-9d03-4cc9-85a0-dcb7cead8057.png",
+          "Region": "World",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_b3758bad-9d03-4cc9-85a0-dcb7cead8057.png"
+        },
+        {
+          "CRC32": "2351775093",
+          "FileName": "r2_21b24c25-7993-4e15-9f73-b7b766a4d108.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_21b24c25-7993-4e15-9f73-b7b766a4d108.png"
+        },
+        {
+          "CRC32": "177663917",
+          "FileName": "r2_5e2ffbfe-3a8e-4508-888d-df4d3b9b8147.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_5e2ffbfe-3a8e-4508-888d-df4d3b9b8147.png"
+        },
+        {
+          "CRC32": "1537923616",
+          "FileName": "r2_645a388e-613f-4873-8851-a02063b4dde4.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_645a388e-613f-4873-8851-a02063b4dde4.png"
+        },
+        {
+          "CRC32": "3909835186",
+          "FileName": "r2_f46776b3-1913-48d5-884b-adf0af7d0542.png",
+          "Region": "World",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_f46776b3-1913-48d5-884b-adf0af7d0542.png"
         }
       ]
     },
     "CommunityRating": "2.57142857142857",
     "DatabaseID": "26194",
     "Developer": "Visceral Games",
+    "ESRB": "M - Mature",
     "Genres": "Shooter",
     "Name": "Battlefield: Hardline",
     "Overview": "Battlefield Hardline is a first-person shooter video game developed by Visceral Games in collaboration with EA Digital Illusions CE and published by Electronic Arts. It was released in March 2015 for Microsoft Windows, PlayStation 3, PlayStation 4, Xbox 360 and Xbox One. Unlike the previous games in the Battlefield series, Hardline focuses on crime, heist and policing elements instead of military warfare.\n\nUpon release, the game received a mixed critical reception, with critics praising the game's multiplayer mode, voice acting and accessibility, while criticizing the game's plot, stealth and narrative.",
     "Publisher": "Electronic Arts",
     "ReleaseDate": "2015-03-17",
-    "VideoURL": "http://www.youtube.com/watch?v=O0TfCQAQJAE"
+    "VideoURL": "http://www.youtube.com/watch?v=O0TfCQAQJAE",
+    "WikipediaURL": "https://en.wikipedia.org/wiki/Battlefield_Hardline"
   },
   {
     "Artwork": {
@@ -189927,7 +190259,7 @@
         }
       ]
     },
-    "CommunityRating": "3.16666666666667",
+    "CommunityRating": "3.17857142857143",
     "DatabaseID": "167765",
     "Developer": "Electronic Arts Canada",
     "ESRB": "E - Everyone",

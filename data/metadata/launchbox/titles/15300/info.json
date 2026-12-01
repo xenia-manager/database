@@ -1,5 +1,14 @@
 {
   "Artwork": {
+    "Background": [
+      {
+        "CRC32": "1805889799",
+        "FileName": "r2_f82d8719-96b4-4287-9c02-22916b4f1ce0.jpg",
+        "Region": "World",
+        "Type": "Fanart - Background",
+        "URL": "http://images.launchbox-app.com/r2_f82d8719-96b4-4287-9c02-22916b4f1ce0.jpg"
+      }
+    ],
     "Banner": [
       {
         "CRC32": "2628959594",
@@ -15,6 +24,13 @@
           "FileName": "4660de55-6dbe-46f8-9193-09e4822e6537.png",
           "Type": "Box - 3D",
           "URL": "http://images.launchbox-app.com/4660de55-6dbe-46f8-9193-09e4822e6537.png"
+        },
+        {
+          "CRC32": "1984494765",
+          "FileName": "r2_7185a488-96a6-40a3-96f8-a04b56870005.png",
+          "Region": "North America",
+          "Type": "Box - 3D",
+          "URL": "http://images.launchbox-app.com/r2_7185a488-96a6-40a3-96f8-a04b56870005.png"
         }
       ],
       "Back": [
@@ -26,10 +42,10 @@
         },
         {
           "CRC32": "4217997414",
-          "FileName": "daa64824-e95d-45f2-8096-1c9151adf9c6.jpg",
+          "FileName": "r2_e9509139-2177-43d2-9871-f950b98e2bd2.jpg",
           "Region": "North America",
           "Type": "Box - Back",
-          "URL": "http://images.launchbox-app.com/daa64824-e95d-45f2-8096-1c9151adf9c6.jpg"
+          "URL": "http://images.launchbox-app.com/r2_e9509139-2177-43d2-9871-f950b98e2bd2.jpg"
         }
       ],
       "Front": [
@@ -83,9 +99,10 @@
     "Other": [
       {
         "CRC32": "653928890",
-        "FileName": "99c2176c-18c6-494e-bd6f-a2ae125dca34.png",
+        "FileName": "r2_6886baee-3252-4083-b6aa-290bb2f33d64.png",
+        "Region": "World",
         "Type": "Clear Logo",
-        "URL": "http://images.launchbox-app.com/99c2176c-18c6-494e-bd6f-a2ae125dca34.png"
+        "URL": "http://images.launchbox-app.com/r2_6886baee-3252-4083-b6aa-290bb2f33d64.png"
       }
     ],
     "Screenshots": [
@@ -129,5 +146,6 @@
   "Name": "Beijing 2008",
   "Overview": "Game modes include practice, regular competition (where the player can select or deselect each event, for men and women), random events, Decathlon or Heptathlon and of course, the Olympics. While in previous games the Olympics were usually just a set of events, in Beijing 2008 they are much more complex, and feature a game where the player must complete a number of challenges each day with the difficulty level and number of necessary successes increasing progressively. While in the other modes there is a slight slowdown during the technical parts of the events, in Olympic the player must assign points to it, and trigger when required. The player also needs to assign points to other key areas, such as speed, technique or accuracy. Failing to reach the goal for the day forces the player to load the game and try again.",
   "Publisher": "Sega of America",
-  "ReleaseDate": "2008-07-08"
+  "ReleaseDate": "2008-07-08",
+  "WikipediaURL": "https://en.wikipedia.org/wiki/Beijing_2008_(video_game)"
 }
