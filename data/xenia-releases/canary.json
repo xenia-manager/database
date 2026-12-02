@@ -1,5 +1,89 @@
 [
   {
+    "tag_name": "60622f4",
+    "target_commitish": "60622f44f12250c49d55bb719a1321cb48d8438e",
+    "published_at": "2026-12-02T19:28:35Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/60622f4",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/60622f44f12250c49d55bb719a1321cb48d8438e",
+    "changelog": {
+      "title": "60622f4_canary_experimental",
+      "changes": "- [Base] Signal a POSIX thread's handle before it unwinds on exit (`60622f4`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/db77f54...60622f4"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/60622f4/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/60622f4/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "db77f54",
+    "target_commitish": "db77f54c6c6ae31bb8c0154d4937194f34c251b3",
+    "published_at": "2026-12-02T18:53:29Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/db77f54",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/db77f54c6c6ae31bb8c0154d4937194f34c251b3",
+    "changelog": {
+      "title": "db77f54_canary_experimental",
+      "changes": "- [UI] Show the platform in crash reports (`db77f54`)\n- [UI] Refactor the crash dialog class into its header (`717a603`)\n- [UI] Keep copied text on the GTK clipboard after Xenia closes (`83a35aa`)\n- [Base] Format StringBuffer appends into a stack buffer (`2098fc1`)\n- [Base] Drain all published log lines before flushing (`0471a57`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/0568de8...db77f54"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/db77f54/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/db77f54/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "0568de8",
+    "target_commitish": "0568de8b60244fc7cb9dacc703b5c4561d2d42a7",
+    "published_at": "2026-12-02T18:17:32Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/0568de8",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/0568de8b60244fc7cb9dacc703b5c4561d2d42a7",
+    "changelog": {
+      "title": "0568de8_canary_experimental",
+      "changes": "- [Kernel] Implement NtWriteFileGather (`0568de8`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/3d302f8...0568de8"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/0568de8/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/0568de8/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "3d302f8",
+    "target_commitish": "3d302f87fc7a2e47f6ed8d1ba568cbf064b00e21",
+    "published_at": "2026-12-02T17:34:16Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/3d302f8",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/3d302f87fc7a2e47f6ed8d1ba568cbf064b00e21",
+    "changelog": {
+      "title": "3d302f8_canary_experimental",
+      "changes": "- [UI] Initialize crash dialog members in the init list (`3d302f8`)\n- [Kernel] Build unwind switch keys with a helper (`923cdff`)\n- [App] Apply storage_root set in the config file (`5e97c9a`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/8db8b2e...3d302f8"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/3d302f8/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/3d302f8/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "8db8b2e",
     "target_commitish": "8db8b2e5ff2064f48bb7079bd9904ff8bc98cfb7",
     "published_at": "2026-11-30T23:12:30Z",
