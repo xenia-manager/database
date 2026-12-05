@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "48b128e",
+    "target_commitish": "48b128e93ab36f137b9d72dffeda706200a33a56",
+    "published_at": "2026-12-05T15:42:02Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/48b128e",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/48b128e93ab36f137b9d72dffeda706200a33a56",
+    "changelog": {
+      "title": "48b128e_canary_experimental",
+      "changes": "- [Base] Batch log sink writes so a console doesn't stall logging threads (`48b128e`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/60622f4...48b128e"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/48b128e/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/48b128e/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "60622f4",
     "target_commitish": "60622f44f12250c49d55bb719a1321cb48d8438e",
     "published_at": "2026-12-02T19:28:35Z",
