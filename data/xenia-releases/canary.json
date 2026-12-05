@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "f60fa20",
+    "target_commitish": "f60fa203115bf350a8302f62e110de610524da1d",
+    "published_at": "2026-12-05T18:57:07Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/f60fa20",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/f60fa203115bf350a8302f62e110de610524da1d",
+    "changelog": {
+      "title": "f60fa20_canary_experimental",
+      "changes": "- [Vulkan] Use per-corner patches for control point indexed tessellation (`f60fa20`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/48b128e...f60fa20"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/f60fa20/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/f60fa20/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "48b128e",
     "target_commitish": "48b128e93ab36f137b9d72dffeda706200a33a56",
     "published_at": "2026-12-05T15:42:02Z",

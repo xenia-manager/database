@@ -16350,7 +16350,7 @@
     "issue": 187,
     "id": "454109EC",
     "title": "NHL: Legacy Edition",
-    "updated": "2026-11-13T07:09:57Z",
+    "updated": "2026-12-05T17:43:11Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -16359,6 +16359,7 @@
       "others": [
         "gpu-drawing-missing",
         "tech-engine-impact",
+        "gpu-readback",
         "backwards-compatibility-unsupported"
       ]
     },
