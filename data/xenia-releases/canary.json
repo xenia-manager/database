@@ -1,5 +1,47 @@
 [
   {
+    "tag_name": "7247cf8",
+    "target_commitish": "7247cf88131ae23a0bac026b14a866ca862eb3fd",
+    "published_at": "2026-12-06T22:19:16Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/7247cf8",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/7247cf88131ae23a0bac026b14a866ca862eb3fd",
+    "changelog": {
+      "title": "7247cf8_canary_experimental",
+      "changes": "- [Vulkan] Shader depth bias for unorm24 on float32 depth (`7247cf8`)\n- [XAM] Resolve existing HDD content packages to their header file (`5168adc`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/fc87e02...7247cf8"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7247cf8/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7247cf8/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "fc87e02",
+    "target_commitish": "fc87e0269995cb19aaeed8db97e9250c2aecc917",
+    "published_at": "2026-12-06T17:41:57Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/fc87e02",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/fc87e0269995cb19aaeed8db97e9250c2aecc917",
+    "changelog": {
+      "title": "fc87e02_canary_experimental",
+      "changes": "- [GPU] Make vertex buffers fetched by pixel shaders resident (`fc87e02`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/886f7ec...fc87e02"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/fc87e02/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/fc87e02/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "886f7ec",
     "target_commitish": "886f7ec7ada11cbbeb1d12c183b5ebb3c735c505",
     "published_at": "2026-12-06T02:16:35Z",
