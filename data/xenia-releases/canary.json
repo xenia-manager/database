@@ -1,5 +1,68 @@
 [
   {
+    "tag_name": "886f7ec",
+    "target_commitish": "886f7ec7ada11cbbeb1d12c183b5ebb3c735c505",
+    "published_at": "2026-12-06T02:16:35Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/886f7ec",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/886f7ec7ada11cbbeb1d12c183b5ebb3c735c505",
+    "changelog": {
+      "title": "886f7ec_canary_experimental",
+      "changes": "- [APU] Ignore an XMA loop end inside the packet header (`886f7ec`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/81cadf3...886f7ec"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/886f7ec/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/886f7ec/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "81cadf3",
+    "target_commitish": "81cadf32753e69c7bce2ecbc66ad51046d7f7561",
+    "published_at": "2026-12-06T01:52:26Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/81cadf3",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/81cadf32753e69c7bce2ecbc66ad51046d7f7561",
+    "changelog": {
+      "title": "81cadf3_canary_experimental",
+      "changes": "- [CI] Cache compiler output between builds (`81cadf3`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/b18fd86...81cadf3"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/81cadf3/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/81cadf3/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "b18fd86",
+    "target_commitish": "b18fd867d33a3045a7611fc222a9baca85982454",
+    "published_at": "2026-12-05T22:33:21Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/b18fd86",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/b18fd867d33a3045a7611fc222a9baca85982454",
+    "changelog": {
+      "title": "b18fd86_canary_experimental",
+      "changes": "- [Build] Add .clang-tidy with checks that are safe to fix (`b18fd86`)\n- [Build] Run xb tidy in parallel and fix it on Windows (`235a9d5`)\n- [Build] Fix xb tidy on Linux (`1e815eb`)\n- [Build] Add -j/--jobs option to xb build (`e819ebc`)\n- [Build] Generate version.h from CMake instead of xb (`71ea2fc`)\n- [GPU] Show a crash dialog when the graphics device is lost (`4c5f250`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/f60fa20...b18fd86"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/b18fd86/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/b18fd86/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "f60fa20",
     "target_commitish": "f60fa203115bf350a8302f62e110de610524da1d",
     "published_at": "2026-12-05T18:57:07Z",
