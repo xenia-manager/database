@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "47c5fe5",
+    "target_commitish": "47c5fe5dc793e91ad6dc0f319a50705bae994b6b",
+    "published_at": "2026-12-06T23:01:44Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/47c5fe5",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/47c5fe5dc793e91ad6dc0f319a50705bae994b6b",
+    "changelog": {
+      "title": "47c5fe5_canary_experimental",
+      "changes": "- [GPU] Copy full resolve readback when the CPU first touches it (`47c5fe5`)\n- [GPU] Copy full resolve readback at the guest's sync points (`6aba857`)\n- [GPU] Copy memexport readback at the guest's sync points (`57c6578`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/7247cf8...47c5fe5"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/47c5fe5/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/47c5fe5/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "7247cf8",
     "target_commitish": "7247cf88131ae23a0bac026b14a866ca862eb3fd",
     "published_at": "2026-12-06T22:19:16Z",
