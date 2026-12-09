@@ -2385,10 +2385,10 @@
     "ESRB": "M - Mature",
     "Genres": "Shooter",
     "Name": "Halo 3",
-    "Overview": "Master Chief returns to a Covenant Dominated Earth on a mission to kill the final alien leader. Meanwhile, the Arbiter, Johnson, and Keyes form a loose alliance and escape from Delta Halo. The Covenant is ripped in civil war, and the Elites along with a handful of other alien races become sympathetic to the human cause. Delta Halo's impromptu dis-activation has brought all of the Halos to a \"remote activation phase\". They can be activated from a facility called the ark, which happens to be on Earth.",
+    "Overview": "Master Chief and the Arbiter return to Earth as the Covenant opens a portal leading to the Ark. The campaign concludes the original trilogy’s conflict with the Covenant and the Flood, combining infantry battles, vehicle sections and large encounters with Scarabs. Weapons can be swapped freely, and portable equipment adds new tactical choices to the familiar mix of shooting, grenades and melee attacks.\n\nThe original Xbox 360 release supports a campaign for one player or up to four players cooperatively, with two-player local split-screen. Competitive multiplayer supports up to sixteen players. Forge allows players to rearrange objects and create custom variants on multiplayer maps, while Theater replays saved campaign and multiplayer sessions. These details describe the 2007 Xbox 360 game rather than its later Master Chief Collection release.",
     "Publisher": "Microsoft Game Studios",
     "ReleaseDate": "2007-09-25",
-    "VideoURL": "https://www.youtube.com/watch?v=1guNxg8RA3c",
+    "VideoURL": "https://www.youtube.com/watch?v=8etWiuKRJiU",
     "WikipediaURL": "https://en.wikipedia.org/wiki/Halo_3"
   },
   {
@@ -4180,7 +4180,7 @@
     "ESRB": "M - Mature",
     "Genres": "Shooter",
     "Name": "Halo: Reach",
-    "Overview": "“Halo: Reach” tells the tragic and heroic story of Noble Team, a group of Spartans, who through great sacrifice and courage saved countless lives in the face of impossible odds. The planet Reach is humanity’s last line of defense between the encroaching Covenant and their ultimate goal, the destruction of Earth. If it falls, humanity will be perched on the brink of destruction.",
+    "Overview": "Noble Team fights to defend the human colony of Reach during the Covenant invasion that precedes Halo: Combat Evolved. Players take the role of Noble Six and move between ground combat, vehicle battles and a space-fighter mission as the defence of the planet deteriorates. Armour abilities such as sprint, jetpacks and active camouflage alter how each encounter can be approached, while credits unlock cosmetic armour options for the player’s Spartan.\n\nThe original Xbox 360 game includes a single-player campaign with up to four-player cooperative play, two-player local campaign split-screen, four-player Firefight and competitive multiplayer for up to sixteen players. Forge and Theater provide tools for custom maps, game variants and saved replays. The campaign, controls and feature set described here belong to the 2010 Xbox 360 release.",
     "Publisher": "Microsoft Game Studios",
     "ReleaseDate": "2010-09-14",
     "VideoURL": "https://www.youtube.com/watch?v=5iWyoxv_V8o",
@@ -9511,7 +9511,7 @@
     "ESRB": "M - Mature",
     "Genres": "Shooter",
     "Name": "Halo 4",
-    "Overview": "Halo 4 is the start of a new saga in the Master Chief's story. This saga is known as the Reclaimer Saga. At the end of the legendary mode of Halo 3 we see Master Chief Petty Officer John-117 orbiting a planet and hear him say to Cortana \"Wake me when you need me\". Well now is the time to be needed. The game starts where you last left off in a torn in half ship orbiting a planet around four years after the events of Halo 3. John wakes up to Cortana screaming \"John I need you!\" This creates the beginning of a new saga. In Halo 4 we see a new breed of enemies called the Prometheans. The Prometheans are AIs created by the Forerunners to protect a planet. Unfortunately you're seen as a threat. However despite being made by the Forerunners the Prometheans have a much darker and more sinister plot. Also aside from the Prometheans, Cortana is turning rampant and has begun to turn on the Master Chief. As a new twist, the Master Chief will be working together with the Spartan IV's the replacements to the Master Chief.",
+    "Overview": "Master Chief awakens aboard the damaged Forward Unto Dawn and is drawn to the Forerunner world of Requiem. Alongside Cortana, whose worsening condition becomes central to the story, he faces Covenant forces and the Prometheans. New Forerunner weapons, armour abilities and vehicle encounters extend the series’ combination of shooting, melee combat and grenades.\n\nThe original Xbox 360 release includes a campaign for one player or up to four players cooperatively, with two-player local split-screen. Competitive War Games supports up to sixteen players and introduces Spartan-IV progression and custom loadouts. Spartan Ops provides separate episodic cooperative missions for up to four players, set after the campaign aboard the UNSC Infinity. Forge and Theater support custom multiplayer creations and replays. The standard retail package contains two discs, with the second used for the multiplayer installation.",
     "Publisher": "Microsoft Studios",
     "ReleaseDate": "2012-11-06",
     "VideoURL": "https://www.youtube.com/watch?v=3A785RkGfl0",
@@ -16929,7 +16929,7 @@
         }
       ]
     },
-    "CommunityRating": "3.93181818181818",
+    "CommunityRating": "3.95652173913043",
     "DatabaseID": "7174",
     "Developer": "Capcom",
     "ESRB": "M - Mature",
@@ -19781,13 +19781,6 @@
       },
       "Disc": [
         {
-          "CRC32": "2238265337",
-          "FileName": "r2_11affa23-60c1-4ec0-af2e-6acf9d1b7600.png",
-          "Region": "Europe",
-          "Type": "Disc",
-          "URL": "http://images.launchbox-app.com/r2_11affa23-60c1-4ec0-af2e-6acf9d1b7600.png"
-        },
-        {
           "CRC32": "2829835979",
           "FileName": "r2_587db637-285f-4b7a-b871-5af9d9acd1b4.png",
           "Region": "Germany",
@@ -19800,6 +19793,13 @@
           "Region": "North America",
           "Type": "Disc",
           "URL": "http://images.launchbox-app.com/ff58084f-7cc4-46a2-bd88-72a4b9c73d54.png"
+        },
+        {
+          "CRC32": "2238265337",
+          "FileName": "r2_11affa23-60c1-4ec0-af2e-6acf9d1b7600.png",
+          "Region": "North America",
+          "Type": "Disc",
+          "URL": "http://images.launchbox-app.com/r2_11affa23-60c1-4ec0-af2e-6acf9d1b7600.png"
         }
       ],
       "Other": [
@@ -52435,7 +52435,7 @@
         }
       ]
     },
-    "CommunityRating": "3.97368421052632",
+    "CommunityRating": "4.025",
     "DatabaseID": "10940",
     "Developer": "Epic Games",
     "ESRB": "T - Teen",
@@ -73170,7 +73170,7 @@
     "ESRB": "M - Mature",
     "Genres": "Shooter",
     "Name": "Halo: Combat Evolved Anniversary",
-    "Overview": "Halo: Combat Evolved Anniversary immerses you in the landmark campaign and genre-defining multiplayer game that helped revolutionize the first-person shooter genre and sparked one of the most iconic science-fiction universes of all time. With a bounty of new features including cooperative play over Xbox Live, a bundle of some of the most beloved multiplayer maps in Halo history reimagined for Xbox Live, new challenges and a new story to uncover, Halo Anniversary compels you to return to return once more to the ringworld of Halo.\n\nAs a member of an elite military force, you must fight to defend the Earth from alien aggressors on the ancient alien artifact known as Halo. You must fight your way through Halo's mountainous terrain and underground labyrinth to discover the secrets of the mysterious world, and protect the human race. Escaping Halo with your life requires a cunning wit and a major arsenal of weapons. \n\n\nSwitch between foot-based fighting and vehicle-based attacks, where you can pilot flyers, tanks, or buggies, or man the guns while another squad member drives. Multiplayer action in Halo: Combat Evolved gives players the option of co-op missions or free-for-all shootouts.",
+    "Overview": "This tenth-anniversary Xbox 360 edition remasters the campaign of Halo: Combat Evolved. After the Pillar of Autumn reaches an unexplored ringworld, Master Chief and Cortana help the surviving human forces fight the Covenant and uncover the purpose of Halo. Players can switch between the remastered presentation and the original campaign graphics. New terminals add background to the setting, and the campaign supports two-player cooperative play locally or over Xbox Live.\n\nThe multiplayer component uses Halo: Reach’s engine and includes six remade competitive maps plus the Installation 04 Firefight map. Competitive modes support up to sixteen players. This differs from the later Master Chief Collection edition, which offers the original Combat Evolved multiplayer. Optional Kinect voice features accompany the Xbox 360 release. Development credits include 343 Industries, Saber Interactive and Certain Affinity; the underlying original campaign was created by Bungie.",
     "Publisher": "Microsoft",
     "ReleaseDate": "2011-11-15",
     "VideoURL": "https://www.youtube.com/watch?v=f1PkUrEggu4",
@@ -110714,7 +110714,7 @@
         }
       ]
     },
-    "CommunityRating": "3.77027027027027",
+    "CommunityRating": "3.77631578947368",
     "DatabaseID": "15276",
     "Developer": "Sega AM2",
     "ESRB": "E10+ - Everyone 10+",
@@ -132345,9 +132345,11 @@
     },
     "CommunityRating": "3.21428571428571",
     "DatabaseID": "16797",
+    "Developer": "Hudson Soft",
     "Genres": "Action",
     "Name": "Fuzion Frenzy 2",
     "Overview": "Until four years ago, Fuzion Frenzy was the most popular tournament on Earth and was broadcast live to all corners of the world. However, due to the extreme competitiveness of the players, the leaders of Earth banned it, fearing its influence on the general population.\n\nRecently, however, the world's leaders have struggled with the problem of overpopulation, and have come up with a plan for the citizens of Earth to immigrate to space. To encourage immigration, the leaders have brought back the Fuzion Frenzy tournament, but with a change they have set up game zones on various other planets. The people of Earth welcome this news, especially the announcement that the leaders have reinstated the six most famous players, who are returning with renewed enthusiasm.\n\nFuzion Frenzy 2 combines over 40 mini games with futuristic arcade action, custom tournaments, Xbox Live features and more to create the ultimate party game exclusively on Xbox 360. Play with your friends and family to find out who is the strongest among you.",
+    "Publisher": "Microsoft Game Studios",
     "ReleaseDate": "2007-01-30",
     "VideoURL": "http://www.youtube.com/watch?v=yzM1eFsgHEQ",
     "WikipediaURL": "https://en.wikipedia.org/wiki/Fuzion_Frenzy_2"
@@ -159255,7 +159257,7 @@
         }
       ]
     },
-    "CommunityRating": "3.1",
+    "CommunityRating": "3.13636363636364",
     "DatabaseID": "24783",
     "Developer": "M2",
     "ESRB": "Not Rated",
@@ -163853,6 +163855,7 @@
     "Genres": "Platform",
     "Name": "Doodle Jump",
     "Overview": "Doodle Jump for Kinect brings the climbing game to Xbox Live Arcade with full-body controls. Step sideways to guide the bouncing Doodler from platform to platform, point to shoot at monsters, and flap your arms to fly when the game calls for it. This version introduces three worlds, boss encounters, and power-ups designed around motion controls. Each climb challenges players to collect stars and keep rising past monsters, black holes, and gaps.",
+    "Publisher": "D3 Publisher",
     "ReleaseDate": "2013-06-28",
     "VideoURL": "http://www.youtube.com/watch?v=syVMW5i3OPU",
     "WikipediaURL": "https://en.wikipedia.org/wiki/Doodle_Jump"
@@ -188701,6 +188704,15 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "59425754",
+          "FileName": "r2_604a631a-e6a4-4393-8969-0028ede8ac94.jpg",
+          "Region": "World",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_604a631a-e6a4-4393-8969-0028ede8ac94.jpg"
+        }
+      ],
       "Box": {
         "3D": [
           {
@@ -230402,12 +230414,12 @@
     },
     "CommunityRating": "2.5",
     "DatabaseID": "422822",
-    "Developer": "ACE Team",
+    "Developer": "ACE Team Software",
     "ESRB": "T - Teen",
     "Genres": "Beat 'em Up; Role-Playing",
     "Name": "Zeno Clash II",
     "Overview": "Ghat's story is far from over: Zeno Clash 2 picks up where the deliciously brazen first game left off. After 4 years of waiting, the sequel to ACE Team’s surreal first-person brawler brings more variety in combat and levels, stunning upgraded visuals, and even more bizarre storytelling into the beguiling stonepunk world of Zenozoik. Zeno Clash 2 welcomes new players to the Zeno Clash universe with a new game that will introduce them to the world and fill them in on the backstory. Returning players will delight in the connections between the Ghat’s and Rimat’s new quest and their past adventures. All players will thoroughly enjoy playing a first-person brawler that provides a rarity in modern gaming: a truly unique experience.",
-    "Publisher": "Atlus",
+    "Publisher": "Index Digital Media",
     "ReleaseDate": "2013-07-26",
     "VideoURL": "https://www.youtube.com/watch?v=UiAKqDrgAq8&pp=ygUVemVubyBjbGFzaCAyIHhib3ggMzYw",
     "WikipediaURL": "https://en.wikipedia.org/wiki/Zeno_Clash_2"
