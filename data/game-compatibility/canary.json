@@ -3796,14 +3796,15 @@
     "issue": 988,
     "id": "535107DB",
     "title": "Infinite Undiscovery",
-    "updated": "2026-12-08T23:43:34Z",
+    "updated": "2026-12-09T19:02:21Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
       "others": [
-        "cpu-jit-problems"
+        "cpu-jit-problems",
+        "requires_use_fast_dot_product_true"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/988"
@@ -16467,7 +16468,7 @@
     "issue": 174,
     "id": "53510823",
     "title": "Rise of the Tomb Raider",
-    "updated": "2026-06-23T14:17:02Z",
+    "updated": "2026-12-09T18:53:30Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -16475,6 +16476,7 @@
       ],
       "others": [
         "gpu-drawing-corrupt",
+        "requires_force_depth_clamp",
         "gpu-readback",
         "tech-middleware-scaleform",
         "backwards-compatibility-unsupported"
@@ -17814,13 +17816,16 @@
     "issue": 73,
     "id": "4B4E081A",
     "title": "\u30aa\u30c8\u30e1\u30c7\u30a3\u30a6\u30b9\uff38\uff08\u30a8\u30af\u30bb\u30ec\u30f3\u30c8\uff01\uff09 - Otomedius X (Excellent!)",
-    "updated": "2026-11-20T11:07:42Z",
+    "updated": "2026-12-09T19:02:32Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
-      "others": []
+      "others": [
+        "cpu-jit-problems",
+        "requires_use_fast_dot_product_true"
+      ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/73"
   },
