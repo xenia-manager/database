@@ -3804,7 +3804,7 @@
       ],
       "others": [
         "cpu-jit-problems",
-        "requires_use_fast_dot_product_true"
+        "requires_use_fast_dot_product_false"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/988"
@@ -17824,7 +17824,7 @@
       ],
       "others": [
         "cpu-jit-problems",
-        "requires_use_fast_dot_product_true"
+        "requires_use_fast_dot_product_false"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/73"
