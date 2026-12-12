@@ -7184,7 +7184,7 @@
     "issue": 766,
     "id": "534507F2",
     "title": "Iron Man",
-    "updated": "2026-12-11T13:10:12Z",
+    "updated": "2026-12-12T19:56:34Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -15589,17 +15589,15 @@
     "issue": 237,
     "id": "4343081C",
     "title": "Resident Evil 4",
-    "updated": "2026-07-30T18:01:44Z",
+    "updated": "2026-12-12T19:08:41Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "gpu-drawing-corrupt",
         "tech-middleware-criware",
-        "vsync-off-speedup",
-        "requires_render_target_rov_fsi"
+        "vsync-off-speedup"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/237"
@@ -18481,13 +18479,14 @@
     "issue": 27,
     "id": "415607E1",
     "title": "Call of Duty 3",
-    "updated": "2026-10-28T22:48:52Z",
-    "state": "Playable",
+    "updated": "2026-12-12T20:21:45Z",
+    "state": "Gameplay",
     "labels": {
       "state": [
-        "state-playable"
+        "state-gameplay"
       ],
       "others": [
+        "regression",
         "tech-middleware-demonware",
         "gpu-readback",
         "gpu-viz-query"
