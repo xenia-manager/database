@@ -1,15 +1,35 @@
 [
   {
-    "issue": 1274,
-    "id": "4B4E07D3",
-    "title": "Hellboy: The Science of Evil",
-    "updated": "2026-12-13T12:00:34Z",
+    "issue": 1275,
+    "id": "4C4107E2",
+    "title": "Star Wars The Clone Wars: Republic Heroes",
+    "updated": "2026-12-13T20:20:42Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
-      "others": []
+      "others": [
+        "tech-physics-physx",
+        "tech-engine-merkury"
+      ]
+    },
+    "url": "https://github.com/xenia-canary/game-compatibility/issues/1275"
+  },
+  {
+    "issue": 1274,
+    "id": "4B4E07D3",
+    "title": "Hellboy: The Science of Evil",
+    "updated": "2026-12-13T16:55:36Z",
+    "state": "Gameplay",
+    "labels": {
+      "state": [
+        "state-gameplay"
+      ],
+      "others": [
+        "tech-physics-physx",
+        "tech-engine-merkury"
+      ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1274"
   },
@@ -10535,13 +10555,14 @@
     "issue": 544,
     "id": "454108D8",
     "title": "Army of Two: The 40th Day",
-    "updated": "2026-10-29T17:15:46Z",
+    "updated": "2026-12-13T14:02:18Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
       "others": [
+        "gpu-drawing-missing",
         "tech-engine-unreal",
         "marketplace-nodownload"
       ]
@@ -16091,14 +16112,15 @@
     "issue": 208,
     "id": "4D530901",
     "title": "Game Room",
-    "updated": "2024-09-21T12:58:35Z",
+    "updated": "2026-12-13T17:06:45Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "tech-emulator"
+        "tech-emulator",
+        "tech-engine-merkury"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/208"
@@ -18493,14 +18515,13 @@
     "issue": 27,
     "id": "415607E1",
     "title": "Call of Duty 3",
-    "updated": "2026-12-12T20:21:45Z",
-    "state": "Gameplay",
+    "updated": "2026-12-13T17:03:10Z",
+    "state": "Playable",
     "labels": {
       "state": [
-        "state-gameplay"
+        "state-playable"
       ],
       "others": [
-        "regression",
         "tech-middleware-demonware",
         "gpu-readback",
         "gpu-viz-query"
