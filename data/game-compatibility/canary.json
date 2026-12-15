@@ -1,5 +1,40 @@
 [
   {
+    "issue": 1278,
+    "id": "584113FC",
+    "title": "Assassin's Creed III Liberation HD",
+    "updated": "2026-12-14T17:27:36Z",
+    "state": "Gameplay",
+    "labels": {
+      "state": [
+        "state-gameplay"
+      ],
+      "others": [
+        "tech-engine-anvil",
+        "gpu-readback",
+        "requires_occlusion_query_strict"
+      ]
+    },
+    "url": "https://github.com/xenia-canary/game-compatibility/issues/1278"
+  },
+  {
+    "issue": 1277,
+    "id": "4E4D0864",
+    "title": "Armored Core Verdict Day",
+    "updated": "2026-12-14T17:41:29Z",
+    "state": "Gameplay",
+    "labels": {
+      "state": [
+        "state-gameplay"
+      ],
+      "others": [
+        "gpu-readback",
+        "requires_protect_zero_false"
+      ]
+    },
+    "url": "https://github.com/xenia-canary/game-compatibility/issues/1277"
+  },
+  {
     "issue": 1276,
     "id": "58410846",
     "title": "Alien Hominid HD",
