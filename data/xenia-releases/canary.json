@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "912a647",
+    "target_commitish": "912a64747d8935cb9c0ce5aa53c54f1295b3a2de",
+    "published_at": "2026-12-16T18:34:58Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/912a647",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/912a64747d8935cb9c0ce5aa53c54f1295b3a2de",
+    "changelog": {
+      "title": "912a647_canary_experimental",
+      "changes": "- [GPU] Copy red into alpha for 4:2:2 textures (`912a647`)\n- [GPU] Count 4:2:2 to RGBA8 loads in host texels (`bfd8a66`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/ff7fc3b...912a647"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/912a647/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/912a647/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "ff7fc3b",
     "target_commitish": "ff7fc3b382b48da56b06a448fcbfdfa4f0dfc7af",
     "published_at": "2026-12-13T18:56:08Z",
