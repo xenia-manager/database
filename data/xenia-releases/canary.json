@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "17df8cb",
+    "target_commitish": "17df8cbc70972fc37e1864166e2c5cc4ace50e89",
+    "published_at": "2026-12-18T19:00:05Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/17df8cb",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/17df8cbc70972fc37e1864166e2c5cc4ace50e89",
+    "changelog": {
+      "title": "17df8cb_canary_experimental",
+      "changes": "- [Build] Prefer the clang-format version CI uses (`17df8cb`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/912a647...17df8cb"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/17df8cb/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/17df8cb/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "912a647",
     "target_commitish": "912a64747d8935cb9c0ce5aa53c54f1295b3a2de",
     "published_at": "2026-12-16T18:34:58Z",
