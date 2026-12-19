@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "c9e339c",
+    "target_commitish": "c9e339cc6eceb75d700b7f1a11a21d53c8c4a92c",
+    "published_at": "2026-12-18T20:30:52Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/c9e339c",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/c9e339cc6eceb75d700b7f1a11a21d53c8c4a92c",
+    "changelog": {
+      "title": "c9e339c_canary_experimental",
+      "changes": "- [CI] Don't link libgcc statically in the Linux build (`c9e339c`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/17df8cb...c9e339c"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/c9e339c/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/c9e339c/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "17df8cb",
     "target_commitish": "17df8cbc70972fc37e1864166e2c5cc4ace50e89",
     "published_at": "2026-12-18T19:00:05Z",
