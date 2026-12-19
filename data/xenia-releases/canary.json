@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "1abdb0b",
+    "target_commitish": "1abdb0bbe12fca29a9af2695385fdea91964d6cd",
+    "published_at": "2026-12-19T18:47:40Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/1abdb0b",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/1abdb0bbe12fca29a9af2695385fdea91964d6cd",
+    "changelog": {
+      "title": "1abdb0b_canary_experimental",
+      "changes": "- [Kernel] Use a thread's context in the guest object type tests (`1abdb0b`)\n- [Kernel] Allocate built-in object types directly in ObCreateObject (`52e5235`)\n- [XAM] Return Win32 errors from XamGetPrivateEnumStructureFromHandle (`dfc6b10`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/c9e339c...1abdb0b"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1abdb0b/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1abdb0b/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "c9e339c",
     "target_commitish": "c9e339cc6eceb75d700b7f1a11a21d53c8c4a92c",
     "published_at": "2026-12-18T20:30:52Z",
