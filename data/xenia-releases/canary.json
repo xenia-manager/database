@@ -1,5 +1,68 @@
 [
   {
+    "tag_name": "7db3709",
+    "target_commitish": "7db37093dae81e91c60b7198d779d23b75d14631",
+    "published_at": "2026-12-21T19:28:29Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/7db3709",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/7db37093dae81e91c60b7198d779d23b75d14631",
+    "changelog": {
+      "title": "7db3709_canary_experimental",
+      "changes": "- [CPU] Don't add the vE0000000 offset twice in MMIO-aware accesses (`7db3709`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/1aeaada...7db3709"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7db3709/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7db3709/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "1aeaada",
+    "target_commitish": "1aeaadad3d917183fa4732e885ef098d3a0d28b2",
+    "published_at": "2026-12-21T19:12:08Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/1aeaada",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/1aeaadad3d917183fa4732e885ef098d3a0d28b2",
+    "changelog": {
+      "title": "1aeaada_canary_experimental",
+      "changes": "- [Memory] Check PhysicalHeap alignment on the physical address (`1aeaada`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/8e45fed...1aeaada"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1aeaada/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1aeaada/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "8e45fed",
+    "target_commitish": "8e45fedec3bcd03c80544721d2be8cff2bb86d6c",
+    "published_at": "2026-12-21T18:36:01Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/8e45fed",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/8e45fedec3bcd03c80544721d2be8cff2bb86d6c",
+    "changelog": {
+      "title": "8e45fed_canary_experimental",
+      "changes": "- [GPU] Remove force_depth_clamp (`8e45fed`)\n- [GPU] Skip user clip planes for rectangle lists (`a93a9a1`)\n- [D3D12] Keep vertex shader Z on the far plane at W (`1e0d8bd`)\n- [Vulkan] Round vertex shader results toward zero (`898422c`)\n- [GPU] Clamp rectangle list depth to 0...1 instead of Z clipping (`a7249af`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/dad0401...8e45fed"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/8e45fed/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/8e45fed/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "dad0401",
     "target_commitish": "dad0401839a4f533ccc3297db30c00069193f3e8",
     "published_at": "2026-12-20T21:43:15Z",
