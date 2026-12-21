@@ -13,9 +13,9 @@
   },
   "xenia": {
     "canary": {
-      "tag_name": "1abdb0b",
-      "date": "2026-12-19T18:47:40Z",
-      "url": "https://github.com/xenia-canary/xenia-canary/releases/download/1abdb0b/xenia_canary_windows.7z"
+      "tag_name": "dad0401",
+      "date": "2026-12-20T21:43:15Z",
+      "url": "https://github.com/xenia-canary/xenia-canary/releases/download/dad0401/xenia_canary_windows.7z"
     },
     "netplay": {
       "stable": {
@@ -24,9 +24,9 @@
         "url": "https://github.com/AdrianCassar/xenia-canary/releases/download/v6.0.0/xenia_canary_netplay_windows.zip"
       },
       "nightly": {
-        "tag_name": "ff2c197",
-        "commit_sha": "ff2c197cd3b64a052649516b255832f35900e96e",
-        "date": "2026-12-20T00:30:56Z",
+        "tag_name": "ea6f783",
+        "commit_sha": "ea6f78397ce483290e460879418f5a8ecba15932",
+        "date": "2026-12-20T22:09:54Z",
         "url": "https://nightly.link/AdrianCassar/xenia-canary/workflows/Orchestrator/netplay_canary_experimental/xenia_canary_netplay_windows.zip"
       }
     },
