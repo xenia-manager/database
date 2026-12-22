@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "7dc8aa4",
+    "target_commitish": "7dc8aa40101ea06bfc3725cd6ad0ee0ae0a89f8e",
+    "published_at": "2026-12-22T19:00:39Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/7dc8aa4",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/7dc8aa40101ea06bfc3725cd6ad0ee0ae0a89f8e",
+    "changelog": {
+      "title": "7dc8aa4_canary_experimental",
+      "changes": "- [CPU] Fix functions running before they are relocated (`7dc8aa4`)\n- [Base] Fix ends_with_case never matching (`2212edb`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/1f42b6c...7dc8aa4"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7dc8aa4/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7dc8aa4/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "1f42b6c",
     "target_commitish": "1f42b6c3ab9934a531813c8eec8ed690e269206b",
     "published_at": "2026-12-22T01:32:47Z",
