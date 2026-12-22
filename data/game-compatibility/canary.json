@@ -998,14 +998,13 @@
     "issue": 1209,
     "id": "5451089C",
     "title": "Pictionary: Ultimate Edition",
-    "updated": "2026-09-25T23:30:13Z",
+    "updated": "2026-12-22T02:37:00Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "requires_force_depth_clamp",
         "tech-udraw-required"
       ]
     },
@@ -3056,7 +3055,7 @@
     "issue": 1054,
     "id": "45410961",
     "title": "Need For Speed Most Wanted (2012)",
-    "updated": "2026-11-25T21:35:54Z",
+    "updated": "2026-12-22T02:32:48Z",
     "state": "Playable",
     "labels": {
       "state": [
@@ -3064,7 +3063,6 @@
       ],
       "others": [
         "gpu-drawing-corrupt",
-        "requires_force_depth_clamp",
         "tech-kinect-optional",
         "gpu-readback",
         "gpu-driver-issues-amd"
@@ -3176,14 +3174,13 @@
     "issue": 1046,
     "id": "494707EE",
     "title": "The Chronicles Of Riddick Assault On Dark Athena",
-    "updated": "2026-10-29T16:35:08Z",
+    "updated": "2026-12-22T02:34:03Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
       "others": [
-        "requires_force_depth_clamp",
         "gpu-readback"
       ]
     },
@@ -4667,7 +4664,7 @@
     "issue": 936,
     "id": "584114C6",
     "title": "Minecraft Story Mode 2",
-    "updated": "2026-08-01T17:43:39Z",
+    "updated": "2026-12-22T02:18:58Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -8776,15 +8773,14 @@
     "issue": 666,
     "id": "41560881",
     "title": "Spider-Man: Shattered Dimensions",
-    "updated": "2026-09-25T23:28:37Z",
+    "updated": "2026-12-22T02:35:45Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "gpu-drawing-corrupt",
-        "requires_force_depth_clamp"
+        "gpu-drawing-corrupt"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/666"
@@ -16596,7 +16592,7 @@
     "issue": 174,
     "id": "53510823",
     "title": "Rise of the Tomb Raider",
-    "updated": "2026-12-09T18:53:30Z",
+    "updated": "2026-12-22T02:36:13Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -16604,7 +16600,6 @@
       ],
       "others": [
         "gpu-drawing-corrupt",
-        "requires_force_depth_clamp",
         "gpu-readback",
         "tech-middleware-scaleform",
         "backwards-compatibility-unsupported"
