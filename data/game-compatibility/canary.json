@@ -842,14 +842,15 @@
     "issue": 1221,
     "id": "4156082A",
     "title": "Monsters Vs. Aliens",
-    "updated": "2026-09-21T20:24:58Z",
+    "updated": "2026-12-23T12:07:17Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "backwards-compatibility-unsupported"
+        "backwards-compatibility-unsupported",
+        "tech-engine-goliath"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1221"
@@ -1987,20 +1988,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1132"
   },
   {
-    "issue": 1131,
-    "id": "413307D6",
-    "title": "Air Conflicts Pacific Carriers",
-    "updated": "2026-06-01T11:18:12Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1131"
-  },
-  {
     "issue": 1130,
     "id": "53450814",
     "title": "Virtua Tennis 2009",
@@ -2064,20 +2051,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1126"
   },
   {
-    "issue": 1125,
-    "id": "58410B90",
-    "title": "BurgerTime World Tour",
-    "updated": "2026-05-26T22:51:26Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1125"
-  },
-  {
     "issue": 1123,
     "id": "58410841",
     "title": "3D Ultra Minigolf",
@@ -2111,22 +2084,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1122"
   },
   {
-    "issue": 1121,
-    "id": "464F07D7",
-    "title": "MorphX",
-    "updated": "2026-08-16T15:08:18Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": [
-        "gpu-driver-issues-amd"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1121"
-  },
-  {
     "issue": 1120,
     "id": "4B4F07D5",
     "title": "SAMURAI WARRIORS 2",
@@ -2139,22 +2096,6 @@
       "others": []
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1120"
-  },
-  {
-    "issue": 1119,
-    "id": "4D530888",
-    "title": "Lips",
-    "updated": "2026-12-17T16:48:08Z",
-    "state": "Loads",
-    "labels": {
-      "state": [
-        "state-menus"
-      ],
-      "others": [
-        "tech-microphone-required"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1119"
   },
   {
     "issue": 1118,
@@ -2188,20 +2129,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1117"
   },
   {
-    "issue": 1116,
-    "id": "5841080C",
-    "title": "Space Giraffe",
-    "updated": "2026-05-15T18:25:11Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1116"
-  },
-  {
     "issue": 1115,
     "id": "58410A78",
     "title": "Guwange",
@@ -2231,22 +2158,6 @@
       "others": []
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1114"
-  },
-  {
-    "issue": 1113,
-    "id": "4B4D0800",
-    "title": "Saints Row Gat Out of Hell",
-    "updated": "2026-10-16T09:54:16Z",
-    "state": "Loads",
-    "labels": {
-      "state": [
-        "state-menus"
-      ],
-      "others": [
-        "xam-live-signin-required"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1113"
   },
   {
     "issue": 1112,
@@ -2279,34 +2190,6 @@
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1111"
-  },
-  {
-    "issue": 1110,
-    "id": "58410811",
-    "title": "PAC-MAN",
-    "updated": "2026-05-11T14:23:04Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1110"
-  },
-  {
-    "issue": 1109,
-    "id": "58410837",
-    "title": "Ms PAC-MAN",
-    "updated": "2026-05-11T14:22:37Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1109"
   },
   {
     "issue": 1108,
@@ -2487,20 +2370,6 @@
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1093"
-  },
-  {
-    "issue": 1092,
-    "id": "575207F1",
-    "title": "Legend of the Guardians - The Owls of Ga'Hoole",
-    "updated": "2026-05-04T06:25:40Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1092"
   },
   {
     "issue": 1091,
@@ -2756,23 +2625,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1075"
   },
   {
-    "issue": 1074,
-    "id": "4D4B07D2",
-    "title": "Alien Breed Trilogy",
-    "updated": "2026-06-18T15:37:01Z",
-    "state": "Loads",
-    "labels": {
-      "state": [
-        "state-load"
-      ],
-      "others": [
-        "marketplace-delisted",
-        "kernel-xex-switching"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1074"
-  },
-  {
     "issue": 1073,
     "id": "415607DA",
     "title": "Marvel Ultimate Alliance",
@@ -2787,36 +2639,6 @@
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1073"
-  },
-  {
-    "issue": 1072,
-    "id": "58410991",
-    "title": "ARKANOID Live",
-    "updated": "2026-05-09T13:36:19Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1072"
-  },
-  {
-    "issue": 1071,
-    "id": "555307D3",
-    "title": "Peter Jacksons King Kong",
-    "updated": "2026-10-17T23:09:40Z",
-    "state": "Playable",
-    "labels": {
-      "state": [
-        "state-playable"
-      ],
-      "others": [
-        "gpu-async-compile-issues"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1071"
   },
   {
     "issue": 1070,
@@ -3022,36 +2844,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1058"
   },
   {
-    "issue": 1056,
-    "id": "45410860",
-    "title": "Command & Conquer - Red Alert 3",
-    "updated": "2026-05-04T06:00:58Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": [
-        "tech-engine-sage"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1056"
-  },
-  {
-    "issue": 1055,
-    "id": "4E4D0842",
-    "title": "NARUTO SHIPPUDEN Ultimate Ninja STORM Generations",
-    "updated": "2026-05-04T06:00:18Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1055"
-  },
-  {
     "issue": 1054,
     "id": "45410961",
     "title": "Need For Speed Most Wanted (2012)",
@@ -3069,20 +2861,6 @@
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1054"
-  },
-  {
-    "issue": 1053,
-    "id": "54510875",
-    "title": "Rio",
-    "updated": "2026-05-04T05:57:28Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1053"
   },
   {
     "issue": 1052,
@@ -3143,34 +2921,6 @@
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1049"
   },
   {
-    "issue": 1048,
-    "id": "464F07D8",
-    "title": "Naughty Bear",
-    "updated": "2026-05-21T00:51:55Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1048"
-  },
-  {
-    "issue": 1047,
-    "id": "443607D6",
-    "title": "Back to the Future The Game - 30th Anniversary Edition",
-    "updated": "2026-05-11T16:38:33Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": []
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1047"
-  },
-  {
     "issue": 1046,
     "id": "494707EE",
     "title": "The Chronicles Of Riddick Assault On Dark Athena",
@@ -3215,22 +2965,6 @@
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1043"
-  },
-  {
-    "issue": 1042,
-    "id": "465307DA",
-    "title": "Armored Core: For Answer",
-    "updated": "2026-08-27T21:14:13Z",
-    "state": "Gameplay",
-    "labels": {
-      "state": [
-        "state-gameplay"
-      ],
-      "others": [
-        "gpu-readback"
-      ]
-    },
-    "url": "https://github.com/xenia-canary/game-compatibility/issues/1042"
   },
   {
     "issue": 1040,
@@ -8773,14 +8507,15 @@
     "issue": 666,
     "id": "41560881",
     "title": "Spider-Man: Shattered Dimensions",
-    "updated": "2026-12-22T02:35:45Z",
+    "updated": "2026-12-23T12:04:52Z",
     "state": "Playable",
     "labels": {
       "state": [
         "state-playable"
       ],
       "others": [
-        "gpu-drawing-corrupt"
+        "tech-middleware-criware",
+        "tech-engine-goliath"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/666"
@@ -8803,14 +8538,15 @@
     "issue": 664,
     "id": "415608B2",
     "title": "Spider Man: Edge Of Time",
-    "updated": "2026-08-10T20:22:35Z",
+    "updated": "2026-12-23T12:06:37Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
       "others": [
-        "requires_render_target_rov_fsi"
+        "requires_render_target_rov_fsi",
+        "tech-engine-goliath"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/664"
@@ -8833,7 +8569,7 @@
     "issue": 662,
     "id": "415608B5",
     "title": "The Amazing Spider-Man",
-    "updated": "2026-11-04T18:17:41Z",
+    "updated": "2026-12-23T12:06:36Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -8841,7 +8577,8 @@
       ],
       "others": [
         "gpu-viz-query",
-        "requires_render_target_rov_fsi"
+        "requires_render_target_rov_fsi",
+        "tech-engine-goliath"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/662"
@@ -8850,7 +8587,7 @@
     "issue": 661,
     "id": "41560905",
     "title": "The Amazing Spider-Man 2",
-    "updated": "2026-11-04T18:18:01Z",
+    "updated": "2026-12-23T12:06:35Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -8858,7 +8595,8 @@
       ],
       "others": [
         "gpu-viz-query",
-        "requires_render_target_rov_fsi"
+        "requires_render_target_rov_fsi",
+        "tech-engine-goliath"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/661"
