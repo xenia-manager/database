@@ -1,5 +1,68 @@
 [
   {
+    "tag_name": "96f1828",
+    "target_commitish": "96f18284bd913999dd51bd12db318ec7463eb1f1",
+    "published_at": "2026-12-23T18:40:10Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/96f1828",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/96f18284bd913999dd51bd12db318ec7463eb1f1",
+    "changelog": {
+      "title": "96f1828_canary_experimental",
+      "changes": "- [XAM] Stub NetDll_XHttpConnect and NetDll_XHttpDoWork (`96f1828`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/e6b4189...96f1828"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/96f1828/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/96f1828/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "e6b4189",
+    "target_commitish": "e6b418902b9935e0f39b0778c7bc81b77c0440c5",
+    "published_at": "2026-12-23T18:17:22Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/e6b4189",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/e6b418902b9935e0f39b0778c7bc81b77c0440c5",
+    "changelog": {
+      "title": "e6b4189_canary_experimental",
+      "changes": "- [APP] Fix kernel_state.cc being compiled twice (`e6b4189`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/743ad36...e6b4189"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e6b4189/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e6b4189/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "743ad36",
+    "target_commitish": "743ad36f0ec7fe216fe97ab00e6838492533a9f8",
+    "published_at": "2026-12-23T17:55:24Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/743ad36",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/743ad36f0ec7fe216fe97ab00e6838492533a9f8",
+    "changelog": {
+      "title": "743ad36_canary_experimental",
+      "changes": "- [Memory] Don't round physical allocations up to their alignment (`743ad36`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/7dc8aa4...743ad36"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/743ad36/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/743ad36/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "7dc8aa4",
     "target_commitish": "7dc8aa40101ea06bfc3725cd6ad0ee0ae0a89f8e",
     "published_at": "2026-12-22T19:00:39Z",
