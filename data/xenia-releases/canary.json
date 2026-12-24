@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "c8a920e",
+    "target_commitish": "c8a920eba1230349aa85a915168b248e89c2c8f6",
+    "published_at": "2026-12-24T01:25:42Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/c8a920e",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/c8a920eba1230349aa85a915168b248e89c2c8f6",
+    "changelog": {
+      "title": "c8a920e_canary_experimental",
+      "changes": "- [UI] Fix window size changing between monitors (`c8a920e`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/96f1828...c8a920e"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/c8a920e/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/c8a920e/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "96f1828",
     "target_commitish": "96f18284bd913999dd51bd12db318ec7463eb1f1",
     "published_at": "2026-12-23T18:40:10Z",
