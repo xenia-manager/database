@@ -1,5 +1,68 @@
 [
   {
+    "tag_name": "9f27f98",
+    "target_commitish": "9f27f985e48f4732891073d14dc2b10e4cd31c0d",
+    "published_at": "2026-12-24T20:49:32Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/9f27f98",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/9f27f985e48f4732891073d14dc2b10e4cd31c0d",
+    "changelog": {
+      "title": "9f27f98_canary_experimental",
+      "changes": "- [Testing] Give the heap release test a Memory object (`9f27f98`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/5398089...9f27f98"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/9f27f98/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/9f27f98/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "5398089",
+    "target_commitish": "53980895d321322c5ee1357179e1303670c0619e",
+    "published_at": "2026-12-24T20:18:55Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5398089",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/53980895d321322c5ee1357179e1303670c0619e",
+    "changelog": {
+      "title": "5398089_canary_experimental",
+      "changes": "- [Config] Keep game config values out of the saved config (`5398089`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/d89a6d0...5398089"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/5398089/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/5398089/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "d89a6d0",
+    "target_commitish": "d89a6d094a516da25c946023a88794cbbcf438b0",
+    "published_at": "2026-12-24T19:44:12Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/d89a6d0",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/d89a6d094a516da25c946023a88794cbbcf438b0",
+    "changelog": {
+      "title": "d89a6d0_canary_experimental",
+      "changes": "- [XAM] Fix crash in games without an SPA (`d89a6d0`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/c8a920e...d89a6d0"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/d89a6d0/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/d89a6d0/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "c8a920e",
     "target_commitish": "c8a920eba1230349aa85a915168b248e89c2c8f6",
     "published_at": "2026-12-24T01:25:42Z",
