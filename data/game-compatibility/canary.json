@@ -1,5 +1,21 @@
 [
   {
+    "issue": 1282,
+    "id": "464F07D7",
+    "title": "MorphX",
+    "updated": "2026-12-28T23:44:49Z",
+    "state": "Gameplay",
+    "labels": {
+      "state": [
+        "state-gameplay"
+      ],
+      "others": [
+        "gpu-driver-issues-amd"
+      ]
+    },
+    "url": "https://github.com/xenia-canary/game-compatibility/issues/1282"
+  },
+  {
     "issue": 1280,
     "id": "58410AE9",
     "title": "Happy Wars",
@@ -3048,15 +3064,13 @@
     "issue": 1033,
     "id": "465607F4",
     "title": "Disorder6",
-    "updated": "2026-09-25T23:32:57Z",
+    "updated": "2026-12-28T22:24:56Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
-      "others": [
-        "requires_force_depth_clamp"
-      ]
+      "others": []
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1033"
   },
@@ -3111,7 +3125,7 @@
     "issue": 1029,
     "id": "464F07EC",
     "title": "Top Gun: Hard Lock",
-    "updated": "2026-08-01T15:26:51Z",
+    "updated": "2026-12-28T22:25:55Z",
     "state": "Gameplay",
     "labels": {
       "state": [
@@ -3433,15 +3447,13 @@
     "issue": 1003,
     "id": "465607E5",
     "title": "\u30de\u30d6\u30e9\u30f4\uff08Muv-Luv\uff09",
-    "updated": "2026-12-01T11:13:05Z",
+    "updated": "2026-12-28T22:30:26Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
-      "others": [
-        "requires_force_depth_clamp"
-      ]
+      "others": []
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/1003"
   },
@@ -6781,7 +6793,7 @@
     "issue": 785,
     "id": "5553088C",
     "title": "Far Cry 3",
-    "updated": "2026-12-28T16:31:24Z",
+    "updated": "2026-12-28T21:43:32Z",
     "state": "Playable",
     "labels": {
       "state": [
@@ -7686,14 +7698,14 @@
     "issue": 723,
     "id": "584107F5",
     "title": "Spyglass Board Games",
-    "updated": "2026-05-11T16:58:21Z",
+    "updated": "2026-12-28T22:06:36Z",
     "state": "Gameplay",
     "labels": {
       "state": [
         "state-gameplay"
       ],
       "others": [
-        "gpu-drawing-missing"
+        "tech-xboxlivevision-optional"
       ]
     },
     "url": "https://github.com/xenia-canary/game-compatibility/issues/723"
