@@ -1,5 +1,131 @@
 [
   {
+    "tag_name": "e058257",
+    "target_commitish": "e058257ab517e3ced8780d88e9c10f0b4cb6d0ae",
+    "published_at": "2026-12-30T21:27:25Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/e058257",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/e058257ab517e3ced8780d88e9c10f0b4cb6d0ae",
+    "changelog": {
+      "title": "e058257_canary_experimental",
+      "changes": "- [UI] Move the crash message out of the Win32 entry point (`e058257`)\n- [UI] Choose the window implementation at startup (`2eb4824`)\n- [UI] Don't assume a Win32 window in shared code (`ac999f0`)\n- [CPU] Keep writable_code_segments unchanged with plugins (`c9b5fbd`)\n- [Patcher] Support allow_plugins in game configs (`d8fe13d`)\n- [Patcher] Support apply_patches in game configs (`b69126a`)\n- [Config] Load game config before title updates and patches (`dd3e990`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/871949b...e058257"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e058257/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e058257/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "c9b5fbd",
+    "target_commitish": "c9b5fbd092abf77f0c0d26708570cdc4bc778cf3",
+    "published_at": "2026-12-30T20:17:56Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/c9b5fbd",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/c9b5fbd092abf77f0c0d26708570cdc4bc778cf3",
+    "changelog": {
+      "title": "c9b5fbd_canary_experimental",
+      "changes": "- [CPU] Keep writable_code_segments unchanged with plugins (`c9b5fbd`)\n- [Patcher] Support allow_plugins in game configs (`d8fe13d`)\n- [Patcher] Support apply_patches in game configs (`b69126a`)\n- [Config] Load game config before title updates and patches (`dd3e990`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/871949b...c9b5fbd"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/c9b5fbd/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/c9b5fbd/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "871949b",
+    "target_commitish": "871949b19128cd01279f5bc7b5ac18bddc185969",
+    "published_at": "2026-12-30T19:56:36Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/871949b",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/871949b19128cd01279f5bc7b5ac18bddc185969",
+    "changelog": {
+      "title": "871949b_canary_experimental",
+      "changes": "- [UI] Hide the cursor over a running game in windowed mode (`871949b`)\n- [UI] Use the double-click of the system for fullscreen (`59ba8d6`)\n- [UI] Open the file picker in the folder of the last game (`aa98c96`)\n- [GPU] Apply vsync and framerate_limit changes while running (`a7db1c1`)\n- [APU] Apply mute changes right away with XAudio2 (`50f7aa5`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/2d07736...871949b"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/871949b/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/871949b/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "a7db1c1",
+    "target_commitish": "a7db1c18555e838c19acf40a2ebe2ffe473f79b7",
+    "published_at": "2026-12-30T19:33:24Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/a7db1c1",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/a7db1c18555e838c19acf40a2ebe2ffe473f79b7",
+    "changelog": {
+      "title": "a7db1c1_canary_experimental",
+      "changes": "- [GPU] Apply vsync and framerate_limit changes while running (`a7db1c1`)\n- [APU] Apply mute changes right away with XAudio2 (`50f7aa5`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/2d07736...a7db1c1"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/a7db1c1/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/a7db1c1/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "2d07736",
+    "target_commitish": "2d0773633dab62da69ed9c1ae366940289be878a",
+    "published_at": "2026-12-30T18:35:21Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/2d07736",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/2d0773633dab62da69ed9c1ae366940289be878a",
+    "changelog": {
+      "title": "2d07736_canary_experimental",
+      "changes": "- [UI] Fix keyboard shortcuts in ImGui text fields (`2d07736`)\n- [Base] Get the executable path from Windows (`9db911c`)\n- [Build] Link the window demos with the emulator libraries (`b6a7eec`)\n- [Build] Fix the MSVC runtime of Debug and Checked (`0ad2034`)\n- [UI] Center the No Profiles Found dialog (`451b87a`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/5ee8f68...2d07736"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/2d07736/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/2d07736/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "5ee8f68",
+    "target_commitish": "5ee8f687d0c050465cbbdc2f4fa587b803090528",
+    "published_at": "2026-12-30T18:21:21Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/5ee8f68",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/5ee8f687d0c050465cbbdc2f4fa587b803090528",
+    "changelog": {
+      "title": "5ee8f68_canary_experimental",
+      "changes": "- [Config] Reset game config values when launching a title (`5ee8f68`)\n- [Kernel] Fix crash when stopping a game that shows a dialog (`c342f70`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/9f27f98...5ee8f68"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/5ee8f68/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/5ee8f68/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "9f27f98",
     "target_commitish": "9f27f985e48f4732891073d14dc2b10e4cd31c0d",
     "published_at": "2026-12-24T20:49:32Z",
