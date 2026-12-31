@@ -58487,7 +58487,7 @@
         }
       ]
     },
-    "CommunityRating": "3.24137931034483",
+    "CommunityRating": "3.23214285714286",
     "DatabaseID": "12062",
     "Developer": "Ruffian Games",
     "ESRB": "M - Mature",
@@ -115975,23 +115975,42 @@
   },
   {
     "Artwork": {
+      "Background": [
+        {
+          "CRC32": "357622809",
+          "FileName": "r2_9041f1a1-7377-4a4a-a822-66544d884e51.jpg",
+          "Region": "World",
+          "Type": "Fanart - Background",
+          "URL": "http://images.launchbox-app.com/r2_9041f1a1-7377-4a4a-a822-66544d884e51.jpg"
+        }
+      ],
       "Box": {
         "Front": [
           {
             "CRC32": "69110689",
-            "FileName": "50518905-8af5-4077-81f1-4874f90e9480.jpg",
+            "FileName": "r2_b6b35584-95ee-462f-ba07-827fffd2fae0.jpg",
+            "Region": "North America",
             "Type": "Box - Front",
-            "URL": "http://images.launchbox-app.com/50518905-8af5-4077-81f1-4874f90e9480.jpg"
+            "URL": "http://images.launchbox-app.com/r2_b6b35584-95ee-462f-ba07-827fffd2fae0.jpg"
+          }
+        ],
+        "Spine": [
+          {
+            "CRC32": "697713718",
+            "FileName": "r2_52ef079c-8f1d-4a6b-a528-61f8d1183371.jpg",
+            "Region": "North America",
+            "Type": "Box - Spine",
+            "URL": "http://images.launchbox-app.com/r2_52ef079c-8f1d-4a6b-a528-61f8d1183371.jpg"
           }
         ]
       },
       "Disc": [
         {
           "CRC32": "676273659",
-          "FileName": "r2_3156ce00-8c60-4b0d-9019-ffafc0505ed2.png",
+          "FileName": "r2_a73fcd13-43ec-4d9e-bd2d-e083220d1e72.png",
           "Region": "North America",
           "Type": "Disc",
-          "URL": "http://images.launchbox-app.com/r2_3156ce00-8c60-4b0d-9019-ffafc0505ed2.png"
+          "URL": "http://images.launchbox-app.com/r2_a73fcd13-43ec-4d9e-bd2d-e083220d1e72.png"
         }
       ],
       "Other": [
@@ -116007,13 +116026,38 @@
           "Type": "Clear Logo",
           "URL": "http://images.launchbox-app.com/b3e4d5e4-f25e-43f0-9e45-b275cc5f1874.png"
         }
+      ],
+      "Screenshots": [
+        {
+          "CRC32": "531450833",
+          "FileName": "r2_183b8238-c66c-46be-8401-977707d5846d.png",
+          "Region": "North America",
+          "Type": "Screenshot - Game Select",
+          "URL": "http://images.launchbox-app.com/r2_183b8238-c66c-46be-8401-977707d5846d.png"
+        },
+        {
+          "CRC32": "1402329001",
+          "FileName": "r2_ad774a03-6bdb-4699-a36c-755fa5679be0.png",
+          "Region": "North America",
+          "Type": "Screenshot - Game Title",
+          "URL": "http://images.launchbox-app.com/r2_ad774a03-6bdb-4699-a36c-755fa5679be0.png"
+        },
+        {
+          "CRC32": "2069060527",
+          "FileName": "r2_31edfbfe-0417-4a1b-8480-8c184b88d67c.png",
+          "Region": "North America",
+          "Type": "Screenshot - Gameplay",
+          "URL": "http://images.launchbox-app.com/r2_31edfbfe-0417-4a1b-8480-8c184b88d67c.png"
+        }
       ]
     },
     "DatabaseID": "15531",
+    "Developer": "EA Bright Light",
     "ESRB": "E - Everyone",
-    "Genres": null,
+    "Genres": "Compilation",
     "Name": "Hasbro Family Game Night Fun Pack",
     "Overview": "Each game is hosted by MR. POTATO HEAD and features rich customization, rewards, multiple party modes, and both classic and remixed versions of the brands you know and love. Play with up to four players locally and online. With so much variety in one bundle, all of your family game nights can be better than ever!\n\nPlay 10 of your favorite Hasbro games in one pack. Each game is hosted by MR. POTATO HEAD and features rich customization, rewards, multiple party modes, and both classic and remixed versions of the brands you know and love.",
+    "Publisher": "Electronic Arts",
     "ReleaseDate": "2011-11-01"
   },
   {
@@ -211921,7 +211965,7 @@
         }
       ]
     },
-    "CommunityRating": "4.60526315789474",
+    "CommunityRating": "4.6025641025641",
     "DatabaseID": "209118",
     "Developer": "Lionhead Studios",
     "ESRB": "M - Mature",

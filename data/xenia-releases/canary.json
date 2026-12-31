@@ -1,5 +1,110 @@
 [
   {
+    "tag_name": "22f9008",
+    "target_commitish": "22f90086f83326cefe4ea13153f96dc4d7df038e",
+    "published_at": "2026-12-31T00:06:46Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/22f9008",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/22f90086f83326cefe4ea13153f96dc4d7df038e",
+    "changelog": {
+      "title": "22f9008_canary_experimental",
+      "changes": "- [XAM] Let users open common saves (`22f9008`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/e589269...22f9008"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/22f9008/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/22f9008/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "e589269",
+    "target_commitish": "e589269962999b2defd862ced3cdfc0dd0f7dd17",
+    "published_at": "2026-12-30T22:46:44Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/e589269",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/e589269962999b2defd862ced3cdfc0dd0f7dd17",
+    "changelog": {
+      "title": "e589269_canary_experimental",
+      "changes": "- [CPU] Fix SysV x64 guest trampoline register convention (`e589269`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/a04db56...e589269"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e589269/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/e589269/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "a04db56",
+    "target_commitish": "a04db56e28130c6b6007f187a556c4106fc4002d",
+    "published_at": "2026-12-30T22:20:02Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/a04db56",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/a04db56e28130c6b6007f187a556c4106fc4002d",
+    "changelog": {
+      "title": "a04db56_canary_experimental",
+      "changes": "- [XAM] Clean up the dummy storage devices (`a04db56`)\n- [XAM] Limit the reported storage space to 1 TiB (`236979c`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/ac78e1c...a04db56"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/a04db56/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/a04db56/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "ac78e1c",
+    "target_commitish": "ac78e1cb570e0503b4a3d40ed4320a639c845f9d",
+    "published_at": "2026-12-30T22:08:22Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/ac78e1c",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/ac78e1cb570e0503b4a3d40ed4320a639c845f9d",
+    "changelog": {
+      "title": "ac78e1c_canary_experimental",
+      "changes": "- [CPU] Preserve xmm6-xmm15 across host calls on SysV x64 (`ac78e1c`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/38b6ea4...ac78e1c"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/ac78e1c/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/ac78e1c/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "38b6ea4",
+    "target_commitish": "38b6ea46b08eb3cef0b439d4f584fe27fed0058b",
+    "published_at": "2026-12-30T21:51:23Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/38b6ea4",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/38b6ea46b08eb3cef0b439d4f584fe27fed0058b",
+    "changelog": {
+      "title": "38b6ea4_canary_experimental",
+      "changes": "- [Kernel] Pass the KAPC to user APC kernel routines (`38b6ea4`)\n- [UI] Move the crash message out of the Win32 entry point (`e058257`)\n- [UI] Choose the window implementation at startup (`2eb4824`)\n- [UI] Don't assume a Win32 window in shared code (`ac999f0`)\n- [CPU] Keep writable_code_segments unchanged with plugins (`c9b5fbd`)\n- [Patcher] Support allow_plugins in game configs (`d8fe13d`)\n- [Patcher] Support apply_patches in game configs (`b69126a`)\n- [Config] Load game config before title updates and patches (`dd3e990`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/871949b...38b6ea4"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/38b6ea4/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/38b6ea4/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "e058257",
     "target_commitish": "e058257ab517e3ced8780d88e9c10f0b4cb6d0ae",
     "published_at": "2026-12-30T21:27:25Z",
