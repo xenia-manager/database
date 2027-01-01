@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "24563c9",
+    "target_commitish": "24563c90b8dadd11dbd057812814bfcade6ba870",
+    "published_at": "2027-01-01T14:25:28Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/24563c9",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/24563c90b8dadd11dbd057812814bfcade6ba870",
+    "changelog": {
+      "title": "24563c9_canary_experimental",
+      "changes": "- [App] Explain the quick exit (`24563c9`)\n- [UI] Add a VSync toggle to the GPU menu (`e3bdd4f`)\n- [Config] Save changes while running (`12c2beb`)\n- [Config] Mark when changed settings apply (`d4ec34a`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/22f9008...24563c9"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/24563c9/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/24563c9/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "22f9008",
     "target_commitish": "22f90086f83326cefe4ea13153f96dc4d7df038e",
     "published_at": "2026-12-31T00:06:46Z",
