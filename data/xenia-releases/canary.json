@@ -1,5 +1,47 @@
 [
   {
+    "tag_name": "7c68b73",
+    "target_commitish": "7c68b731c9ec7bb9d4502c74919ab520970b1ae2",
+    "published_at": "2027-01-02T00:18:08Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/7c68b73",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/7c68b731c9ec7bb9d4502c74919ab520970b1ae2",
+    "changelog": {
+      "title": "7c68b73_canary_experimental",
+      "changes": "- [HID] Pass hotkeys to games with keyboard passthrough (`7c68b73`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/040917a...7c68b73"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7c68b73/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/7c68b73/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
+    "tag_name": "040917a",
+    "target_commitish": "040917a7808ada84c7ead3e5cc13578498b2a892",
+    "published_at": "2027-01-01T23:54:19Z",
+    "url": "https://github.com/xenia-canary/xenia-canary/releases/tag/040917a",
+    "commit_url": "https://github.com/xenia-canary/xenia-canary/commit/040917a7808ada84c7ead3e5cc13578498b2a892",
+    "changelog": {
+      "title": "040917a_canary_experimental",
+      "changes": "- [UI] Fix Ctrl shortcuts in dialogs with a controller connected (`040917a`)\n\n**Full changelog**: https://github.com/xenia-canary/xenia-canary/compare/24563c9...040917a"
+    },
+    "assets": [
+      {
+        "name": "xenia_canary_linux.AppImage",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/040917a/xenia_canary_linux.AppImage"
+      },
+      {
+        "name": "xenia_canary_windows.7z",
+        "url": "https://github.com/xenia-canary/xenia-canary/releases/download/040917a/xenia_canary_windows.7z"
+      }
+    ]
+  },
+  {
     "tag_name": "24563c9",
     "target_commitish": "24563c90b8dadd11dbd057812814bfcade6ba870",
     "published_at": "2027-01-01T14:25:28Z",
